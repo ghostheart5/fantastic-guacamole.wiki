@@ -1,73 +1,66 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ChronoSpark Privacy Policy">
-  <link rel="icon" type="image/png" href="favicon.png"/>
-  <title>ChronoSpark Privacy Policy</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 0 24px 60px;
-      color: #1a1a1a;
-      line-height: 1.6;
-    }
-    h1 { font-size: 2rem; margin-bottom: 4px; }
-    h2 { font-size: 1.25rem; margin-top: 32px; }
-    p, li { font-size: 1rem; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 6px; }
-    a { color: #0070f3; }
-  </style>
-</head>
-<body>
-  <h1>ChronoSpark Privacy Policy</h1>
-  <p>Last updated: 2026-06-18</p>
+ChronoSpark Privacy Policy
 
-  <p>
-    ChronoSpark provides second-brain planning, synthetic intelligence insights, and premium features.
-    This policy explains what data is collected, how it is used, and your rights.
-  </p>
+Effective date: July 4, 2026
 
-  <h2>Information We Collect</h2>
-  <ul>
-    <li>Account data (email) for authentication.</li>
-    <li>App content such as tasks, notes, reflections, and settings you create.</li>
-    <li>Purchase status required to unlock premium access.</li>
-    <li>Operational diagnostics used to improve app reliability.</li>
-  </ul>
+This policy explains what information ChronoSpark processes during normal use and during closed community testing.
 
-  <h2>How We Use Data</h2>
-  <ul>
-    <li>Provide core app functionality and cross-session continuity.</li>
-    <li>Authenticate users securely with Firebase Authentication.</li>
-    <li>Deliver optional AI-generated responses based on your prompts.</li>
-    <li>Manage premium access and restore purchases.</li>
-  </ul>
+1. Information processed
 
-  <h2>Data Sharing</h2>
-  <p>
-    We do not sell personal data. Service providers may process data only as needed to deliver app
-    features (for example: Firebase services and app store billing services).
-  </p>
+ChronoSpark may process:
 
-  <h2>Data Retention</h2>
-  <p>
-    Data is retained while your account is active or as required to deliver services, enforce legal rights,
-    and resolve disputes.
-  </p>
+- Account information, such as an email address and display name, when account authentication is enabled.
+- Content you create, including tasks, goals, notes, reflections, memories, settings, and conversation prompts.
+- Productivity information, including focus sessions, completion history, energy, emotion, momentum, streak, and progression data.
+- Purchase or entitlement status when billing features are enabled.
+- Technical information, including app events, crash diagnostics, operating-system information, an app-generated device identifier, and performance data.
 
-  <h2>Your Rights</h2>
-  <ul>
-    <li>Request account data access or deletion.</li>
-    <li>Reset credentials and update account settings.</li>
-    <li>Request support via the contact method published in your store listing.</li>
-  </ul>
+2. Local storage
 
-  <h2>Contact</h2>
-  <p>For privacy requests, contact: <a href="mailto:privacy@chronospark.app">privacy@chronospark.app</a></p>
-</body>
-</html>
+Most productivity content is stored locally on the device using application storage, preferences, Hive databases, or secure storage where appropriate. Local information remains on the device until it is removed by an available reset feature, app storage is cleared, or the app is uninstalled.
+
+3. External services
+
+Depending on how a build is configured, ChronoSpark may use:
+
+- Firebase Analytics to record feature-usage events.
+- Firebase Crashlytics to receive crash reports and technical diagnostics.
+- Supabase for authentication and aggregated daily productivity metrics. Aggregated metrics may include focus counts, completed tasks, focus duration, momentum, date, and an app-generated device identifier.
+- A configured AI proxy and its upstream AI provider to generate conversational responses. When enabled, the newest prompt, limited recent conversation history, and relevant context such as energy, emotion, profile level, task information, or focus state may be transmitted for processing.
+- Google Play or Apple services for purchases and entitlement restoration when billing is enabled.
+
+ChronoSpark does not place AI-provider credentials in the mobile application. Requests are sent through the configured server-side proxy.
+
+4. How information is used
+
+Information is used to:
+
+- Provide task, focus, progression, notification, insight, and coaching features.
+- Preserve continuity between app sessions.
+- Generate and improve recommendations and conversational responses.
+- Authenticate accounts and restore enabled purchases.
+- Diagnose crashes, measure reliability, and understand aggregate feature usage.
+
+5. Sharing and sale
+
+ChronoSpark does not sell personal information. Information is disclosed to configured service providers only as needed to provide authentication, analytics, crash reporting, AI processing, billing, or other enabled app functionality.
+
+6. Closed-test builds
+
+Closed-test builds may provide Tester Access, bypass premium restrictions, use local AI fallback responses, or disable unfinished cloud-sync functionality. Tester Access creates a local test session and should not be treated as a production account.
+
+7. Retention and deletion
+
+Local data is retained until it is cleared from the device or the app is uninstalled. External providers may retain information according to their own operational and legal requirements. For account or external-data deletion requests, contact the address below.
+
+8. Security
+
+ChronoSpark uses platform storage and secure-storage facilities where appropriate. No system can guarantee absolute security, so closed-test users should avoid entering highly sensitive personal, medical, financial, or confidential information into tasks, reflections, or AI conversations.
+
+9. Changes
+
+This policy may be updated as testing and external-service configuration change. The effective date above identifies the current version.
+
+10. Contact
+
+Privacy and support requests:
+ghostheart131517@gmail.com
