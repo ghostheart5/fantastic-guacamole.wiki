@@ -270,7 +270,7 @@ Related Pages
 [[Tasks]]
 [[Notes]]
 [[Daily Rhythms]]
-[[Missions]]
+[[Our Mission]]
 Summary
 Creator is the primary capture and entry system of ChronoSpark.
 
