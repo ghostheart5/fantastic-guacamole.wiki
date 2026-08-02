@@ -1,271 +1,302 @@
 Core Concepts
-Understanding these core concepts will help you get the most value from ChronoSpark.
+Overview
+ChronoSpark is not a traditional to-do list application.
 
-While tasks, habits, goals, and notes are powerful individually, ChronoSpark is designed as a unified system where every action contributes to a larger picture of personal growth and achievement.
+It is a personal operating system built around planning, execution, reflection, and momentum.
 
-The ChronoSpark Philosophy
-Most productivity apps focus on managing work.
+Understanding these concepts will help you understand how the different parts of the system work together.
 
-ChronoSpark focuses on managing progress.
+Rather than treating tasks, goals, notes, and planning as separate tools, ChronoSpark connects them into a single workflow designed to support daily decision-making and long-term progress.
 
-Instead of treating tasks, habits, goals, and planning as separate activities, ChronoSpark connects them into a single operating system for personal growth and intelligent decision-making.
+The ChronoSpark Model
+ChronoSpark is built around a simple cycle:
 
-The objective is simple:
+Capture
+    ↓
+Understand
+    ↓
+Plan
+    ↓
+Execute
+    ↓
+Reflect
+    ↓
+Adjust
+This cycle appears throughout the entire application.
 
-Create consistent forward movement toward meaningful outcomes.
+Information enters the system.
+
+Context is created.
+
+Decisions are made.
+
+Action is taken.
+
+Progress is reviewed.
+
+The cycle repeats.
+
+Mission Control Thinking
+ChronoSpark is designed as a mission-control environment.
+
+Most planning systems answer:
+
+What do I need to do?
+
+ChronoSpark attempts to answer:
+
+What matters right now?
+
+The difference is important.
+
+The goal is not simply storing information.
+
+The goal is helping users understand priorities, make decisions, and maintain momentum.
+
+Nexus
+Nexus is the operational center of ChronoSpark.
+
+It serves as the primary daily briefing surface and provides awareness of:
+
+Current priorities
+Active work
+Goals
+Daily rhythms
+Planning context
+Guidance opportunities
+Nexus exists to answer:
+
+What should I be paying attention to today?
+
+Creator
+Creator is the capture layer of ChronoSpark.
+
+Its purpose is to reduce friction between intention and action.
+
+Users can quickly create:
 
 Tasks
-Tasks represent individual actions.
-
-They answer the question:
-
-"What should I do next?"
-
-Examples:
-
-Submit a project proposal
-Call a customer
-Schedule an appointment
-Complete a workout
-Tasks are short-term actions that move larger objectives forward.
-
-Without action, plans remain ideas.
-
-Tasks transform plans into progress.
-
-Habits
-Habits represent repeated behaviors.
-
-They answer the question:
-
-"What should I do consistently?"
-
-Examples:
-
-Exercise daily
-Read every evening
-Drink enough water
-Review priorities each morning
-Habits are not about accomplishing a single objective.
-
-They are about building the systems and routines that create lasting success.
-
+Notes
 Goals
-Goals represent desired outcomes.
+Daily Rhythms
+Creator exists to answer:
 
-They answer the question:
+How do I get something into the system quickly?
 
-"Where am I trying to go?"
+SI Console
+The SI Console is the guidance layer.
+
+It transforms planning information into decision support.
+
+Rather than simply showing information, SI Console helps frame:
+
+Priorities
+Opportunities
+Risks
+Decisions
+Recommended actions
+SI Console exists to answer:
+
+Given everything happening right now, what should I do next?
+
+Timeline
+Timeline is the sequencing layer.
+
+It helps organize effort across time.
+
+Instead of viewing work as disconnected items, Timeline helps users understand:
+
+Order
+Milestones
+Scheduling
+Progression
+Dependencies
+Timeline exists to answer:
+
+When should this happen?
+
+Tasks
+Tasks are actionable units of work.
+
+A task represents something that can be completed.
 
 Examples:
 
-Lose 25 pounds
-Start a business
-Earn a certification
-Pay off debt
-Goals provide direction.
+Schedule a meeting
+Finish a report
+Exercise for 30 minutes
+Tasks are the primary execution mechanism within ChronoSpark.
 
-Tasks provide movement.
+Tasks answer:
 
-Habits provide consistency.
-
-Together they create progress.
+What action should I take?
 
 Notes
-Notes represent captured knowledge and ideas.
+Notes capture information.
 
-They answer the question:
-
-"What do I need to remember?"
+They provide context, reflection, planning, and knowledge retention.
 
 Examples:
 
 Meeting notes
-Project ideas
+Ideas
+Research
+Journaling
 Planning sessions
-Personal reflections
-Your notes become a personal knowledge base that supports future decisions and planning.
+Notes answer:
 
-Momentum
-Momentum is one of the most important concepts in ChronoSpark.
-
-Momentum is the positive force created by continuous forward progress.
-
-Every completed task.
-
-Every completed habit.
-
-Every meaningful step toward a goal.
-
-These actions build momentum.
-
-Why Momentum Matters
-Many people fail because they rely on motivation.
-
-Motivation comes and goes.
-
-Momentum grows through action.
-
-Small wins create confidence.
-
-Confidence creates consistency.
-
-Consistency creates results.
-
-ChronoSpark is designed to help maintain momentum even when motivation is low.
-
-Trajectory
-Trajectory is the direction your actions are taking you.
-
-Every decision affects your future path.
-
-Questions ChronoSpark encourages you to consider:
-
-Are my daily actions aligned with my goals?
-Am I moving forward or standing still?
-Which habits are improving my future?
-Which behaviors are slowing my progress?
-Trajectory focuses on direction rather than perfection.
-
-A small course correction today can create massive improvements over time.
-
-Planning Intelligence
-Planning intelligence is the process of turning goals into actionable plans.
-
-ChronoSpark helps users:
-
-Clarify priorities
-Break down large objectives
-Organize responsibilities
-Focus on next actions
-Reduce overwhelm
-The goal is not simply to stay busy.
-
-The goal is to stay effective.
-
-Smart Coach
-Smart Coach is the guidance layer of ChronoSpark.
-
-It helps users think more clearly about priorities, decisions, and progress.
-
-Smart Coach can help you:
-
-Reflect on accomplishments
-Evaluate priorities
-Clarify objectives
-Maintain focus
-Identify opportunities for improvement
-Smart Coach supports decision-making while keeping the user in control.
-
-You remain the decision-maker.
-
-Daily Intelligence
-Daily Intelligence helps transform information into insight.
-
-The system may help identify:
-
-Emerging patterns
-Progress trends
-Areas of growth
-Productivity opportunities
-Potential obstacles
-Rather than simply storing information, ChronoSpark helps users understand what that information means.
-
-Consistency Over Perfection
-One of the fundamental principles of ChronoSpark is:
-
-Consistency beats perfection.
-
-Missing a day does not erase progress.
-
-Experiencing setbacks does not mean failure.
-
-The objective is to continue moving forward.
-
-Small improvements performed regularly create significant long-term outcomes.
-
-Focus on Systems
-Goals are important.
-
-Systems are what achieve goals.
-
-Example:
-
-Goal:
-
-Lose 20 pounds
-Supporting System:
-
-Daily exercise habit
-Healthy meal planning
-Weekly progress reviews
-ChronoSpark helps users build systems that make success more predictable.
-
-Reflection
-Growth requires awareness.
-
-Regular reflection helps answer important questions:
-
-What is working?
-What is not working?
-What should change?
-What should continue?
-ChronoSpark encourages regular reflection because awareness precedes improvement.
-
-Personal Intelligence
-ChronoSpark is designed to become a personalized decision-support system.
-
-Over time, your tasks, habits, goals, notes, and activity create a clearer picture of:
-
-Preferences
-Priorities
-Strengths
-Challenges
-Growth opportunities
-The platform becomes more useful as it learns from your planning behavior and progress patterns.
-
-The ChronoSpark Model
-Everything in ChronoSpark works together.
+What information should I keep?
 
 Goals
-   ↓
-Priorities
-   ↓
-Tasks
-   ↓
-Action
-   ↓
-Progress
-   ↓
+Goals provide direction.
+
+They represent desired outcomes rather than individual actions.
+
+Examples:
+
+Launch a business
+Improve fitness
+Complete a certification
+Save for a house
+Goals answer:
+
+What am I working toward?
+
+Daily Rhythms
+Daily Rhythms are recurring behaviors and routines.
+
+They represent actions that should occur regularly.
+
+Examples:
+
+Morning planning
+Evening reflection
+Daily exercise
+Reading
+Daily Rhythms answer:
+
+What should happen consistently?
+
+Daily Rhythms replace traditional habit terminology within ChronoSpark and better reflect the natural patterns of daily life.
+
+Missions
+A Mission is a larger objective that combines multiple goals, tasks, notes, and planning activities.
+
+Examples:
+
+Launch Business
+
+Complete Degree
+
+Improve Health
+
+Publish First Book
+Missions provide strategic context for everyday work.
+
+Missions answer:
+
+Why am I doing this?
+
 Momentum
-   ↓
-Growth
-Habits reinforce every level.
+Momentum is one of the most important concepts within ChronoSpark.
 
-Notes support every level.
+Momentum is the accumulation of meaningful progress over time.
 
-Smart Coach helps guide every level.
+Momentum is created through:
 
-Success with ChronoSpark
-Users who experience the greatest benefits typically:
+Completed tasks
+Consistent daily rhythms
+Goal advancement
+Regular planning
+Continuous execution
+ChronoSpark is designed to support momentum instead of short bursts of motivation.
 
-Check in daily
-Track meaningful work
-Build consistent habits
-Review goals regularly
-Reflect on progress
-Focus on momentum rather than perfection
-ChronoSpark is not designed to help you do more.
+Guidance
+Guidance is the process of turning information into useful recommendations.
 
-It is designed to help you make meaningful progress on what matters most.
+Guidance may be presented through:
 
-Recommended Next Pages
-Continue exploring ChronoSpark:
+Nexus
+SI Console
+Planning systems
+Recommendations
+Reminder systems
+The objective is not automation.
 
-[[Mission Zero]]
-[[Tasks]]
-[[Habits]]
-[[Goals]]
-[[Notes]]
-[[Dashboard]]
-[[Smart Coach]]
+The objective is better decision support.
+
+The user always remains in control.
+
+Reflection
+Execution is only part of progress.
+
+Reflection is equally important.
+
+ChronoSpark encourages users to regularly review:
+
+Accomplishments
+Challenges
+Decisions
+Priorities
+Direction
+Reflection helps transform experience into learning.
+
+Preferences
+Preferences allow users to customize how ChronoSpark operates.
+
+Examples include:
+
+Notifications
+Reminders
+Voice features
+Theme settings
+Planning behavior
+Preferences help tailor the experience to individual needs.
+
+The Connected System
+The real power of ChronoSpark comes from how the pieces work together.
+
+Mission
+    ↓
+Goal
+    ↓
+Task
+    ↓
+Execution
+    ↓
+Progress
+
+Notes provide context.
+
+Daily Rhythms create consistency.
+
+Timeline organizes effort.
+
+Nexus provides awareness.
+
+SI Console provides guidance.
+Every component serves a purpose.
+
+Together they create a complete planning and execution system.
+
+Summary
+ChronoSpark is built around a simple idea:
+
+Capture information, understand context, make decisions, take action, and maintain momentum.
+
+Nexus provides awareness.
+
+Creator captures information.
+
+SI Console provides guidance.
+
+Timeline organizes effort.
+
+Tasks drive execution.
+
+Goals create direction.
+
+Daily Rhythms build consistency.
+
+Together they form the ChronoSpark operating system.
+
