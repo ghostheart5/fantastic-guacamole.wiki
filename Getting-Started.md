@@ -1,191 +1,218 @@
 Getting Started
-Welcome to ChronoSpark: Smart Planner.
-
-This guide walks you through the core setup process and helps you begin using ChronoSpark effectively within minutes.
-
 Welcome to ChronoSpark
-ChronoSpark is more than a task manager.
+ChronoSpark is a personal operating system for planning, reflection, decision support, and execution.
 
-It is a personal planning and intelligence system designed to help you organize your responsibilities, build consistent habits, achieve meaningful goals, capture important ideas, and make better daily decisions.
+Unlike traditional task managers, ChronoSpark is designed around a mission-control experience that helps you understand what matters, organize your efforts, and maintain momentum over time.
 
-The platform combines productivity tools with intelligent guidance to help you stay focused on what matters most.
+This guide will help you understand the core areas of the app and establish your first workflow.
 
-Step 1: Create Your Account
-To access your data across devices and securely store your information, create an account using one of the available sign-in methods.
+Your First Day In ChronoSpark
+ChronoSpark is organized around four primary experiences:
 
-Available login methods may include:
+Nexus
+Creator
+SI Console
+Timeline
+Together, these systems help you capture information, understand priorities, plan effectively, and move forward consistently.
 
-Email and Password
-Google Sign-In
-Phone Authentication
-Once authenticated, your workspace is automatically created and ready for use.
+Start With Nexus
+Nexus is your daily command center.
 
-Step 2: Complete Mission Zero
-Mission Zero is ChronoSpark's guided activation experience.
+It is the first place you should visit when opening the app.
 
-It introduces the core systems through action rather than lengthy tutorials.
+Nexus provides a high-level view of:
 
-During Mission Zero you may:
+Current priorities
+Active goals
+Upcoming work
+Daily rhythms
+System guidance
+Key focus areas
+The purpose of Nexus is simple:
 
-Create your first task
-Create your first goal
-Create your first habit
-Write your first note
-Explore the dashboard
-Meet the Smart Coach
-The objective is to help you learn ChronoSpark by doing.
+Help you understand what matters today.
 
-Step 3: Understand the Core Systems
-ChronoSpark is built around four primary productivity pillars.
+Most users begin their day here.
+
+Capture Information With Creator
+Creator is ChronoSpark's rapid-entry system.
+
+Whenever you need to add something to the system, Creator is the fastest way to do it.
+
+You can create:
 
 Tasks
-Tasks help manage actionable work.
-
-Examples:
-
-Pay bills
-Complete a project report
-Call a client
-Buy groceries
-Tasks represent actions.
-
-Habits
-Habits are recurring behaviors you want to strengthen.
-
-Examples:
-
-Exercise daily
-Read for 30 minutes
-Drink more water
-Practice mindfulness
-Habits focus on consistency.
-
-Goals
-Goals define larger outcomes you want to achieve.
-
-Examples:
-
-Lose 20 pounds
-Launch a business
-Pay off debt
-Learn a new skill
-Goals provide direction and purpose.
-
 Notes
-Notes allow you to capture ideas, thoughts, plans, and information.
+Goals
+Daily Rhythms
+Creator is designed to remove friction between having an idea and recording it.
 
 Examples:
 
-Meeting notes
-Brainstorming sessions
-Personal reflections
-Research material
-Notes act as your external memory system.
+Create a Task
+Schedule dentist appointment
+Create a Note
+Ideas for project redesign
+Create a Goal
+Complete certification program
+Create a Daily Rhythm
+Morning planning review
+Understand Guidance Through SI Console
+SI Console is ChronoSpark's guidance layer.
 
-Step 4: Build Your First Day
-A simple setup method is:
+It takes your current planning context and helps frame priorities, opportunities, and next actions.
 
-Create 3 Tasks
-Choose three actions that can be completed today.
+Think of SI Console as your mission-control advisor.
 
-Example:
+It helps answer questions like:
+
+What deserves attention?
+What is most important right now?
+Where should I focus next?
+What might I be overlooking?
+SI Console helps support decisions without taking control away from the user.
+
+Plan With Timeline
+Timeline helps organize effort over time.
+
+It allows you to think beyond individual tasks and view work as part of a larger sequence.
+
+Timeline can help you visualize:
+
+Upcoming work
+Milestones
+Long-term objectives
+Planned effort
+Progress over time
+The focus is not simply on what needs to happen.
+
+The focus is on when and in what order it should happen.
+
+Understanding The Core Building Blocks
+ChronoSpark uses several core planning objects.
+
+Tasks
+Tasks are individual actions that can be completed.
+
+Examples:
 
 Send project proposal
-Exercise for 30 minutes
-Schedule dentist appointment
-Create 1 Habit
-Choose one behavior you want to repeat consistently.
+Complete workout
+Pay utility bill
+Tasks drive execution.
 
-Example:
+Notes
+Notes capture information, ideas, planning, and reflection.
 
-Drink 8 glasses of water
-Create 1 Goal
-Choose one meaningful outcome you want to achieve.
+Examples:
 
-Example:
+Research notes
+Meeting summaries
+Personal thoughts
+Project planning
+Notes provide context.
 
-Improve physical health
-Create 1 Note
-Record an idea or insight.
+Goals
+Goals define desired outcomes.
 
-Example:
+Examples:
 
-Personal improvement plan for the month
-Step 5: Explore the Dashboard
-The Dashboard serves as your command center.
+Launch a business
+Improve health
+Learn a new skill
+Goals provide direction.
 
-Here you can:
+Daily Rhythms
+Daily Rhythms represent recurring activities or routines.
 
-Monitor progress
-Review tasks
-Track habits
-View goal statuses
-See productivity metrics
-Access recommendations
-The Dashboard provides a high-level view of your current trajectory.
+Examples:
 
-Step 6: Meet Smart Coach
-Smart Coach is ChronoSpark's intelligent guidance system.
+Morning planning
+Daily exercise
+Evening review
+Daily Rhythms create consistency.
 
-Smart Coach helps you:
+A Simple First Workflow
+If you're new to ChronoSpark, start here:
 
-Review priorities
-Identify next actions
-Maintain momentum
-Reflect on progress
-Stay aligned with goals
-Smart Coach does not replace your decision-making.
+Step 1
+Open Creator and create:
 
-It helps support better decision-making.
+1 Goal
+3 Tasks
+1 Note
+1 Daily Rhythm
+Step 2
+Open Nexus and review your current planning state.
 
-Recommended Daily Workflow
-For the best experience, use ChronoSpark with a simple daily routine.
+Identify:
+
+Today's priorities
+Active commitments
+Areas needing attention
+Step 3
+Visit SI Console.
+
+Review guidance and recommendations related to your planning context.
+
+Step 4
+Use Timeline to organize future work and milestones.
+
+Step 5
+Begin executing your highest-priority task.
+
+Daily Workflow
+Many users follow a simple cycle:
 
 Morning
-Review dashboard
+Review Nexus
 Check priorities
-Plan key tasks
 Review goals
-Throughout the Day
+Plan the day
+Throughout The Day
 Complete tasks
-Track habits
 Capture notes
 Update progress
+Maintain daily rhythms
 Evening
 Review accomplishments
-Reflect on setbacks
-Check momentum
+Reflect on progress
+Adjust plans
 Prepare for tomorrow
-Key Concepts
-Momentum
-Small actions performed consistently produce significant long-term results.
+This routine helps maintain awareness and momentum.
 
-ChronoSpark is designed to help build and maintain momentum.
+Product Philosophy
+ChronoSpark is built around a simple idea:
 
-Consistency
-Progress is created through regular execution, not occasional perfection.
+Capture
+    ↓
+Plan
+    ↓
+Execute
+    ↓
+Reflect
+    ↓
+Improve
+The goal is not to manage more information.
 
-Clarity
-When priorities are visible and organized, decision-making becomes easier.
-
-Growth
-ChronoSpark is designed to support continuous personal and professional development.
+The goal is to make better decisions and maintain forward progress.
 
 Recommended Next Pages
-Continue learning with the following guides:
+Continue exploring:
 
-[[Tasks]]
-[[Habits]]
+[[Overview]]
+[[Core Concepts]]
+[[Nexus]]
+[[Creator]]
+[[SI Console]]
+[[Timeline]]
 [[Goals]]
+[[Tasks]]
 [[Notes]]
-[[Dashboard]]
-[[Smart Coach]]
-Need Help?
-If you're unsure where to begin:
+[[Daily Rhythms]]
+Summary
+ChronoSpark is designed to help you understand what matters, organize your efforts, and maintain momentum.
 
-Complete Mission Zero.
-Create your first task.
-Create your first habit.
-Create your first goal.
-Let momentum build from there.
-Small actions today create meaningful outcomes tomorrow.
+Start by capturing information through Creator, reviewing your priorities in Nexus, using SI Console for guidance, and managing future effort through Timeline.
+
+Everything else builds from there.
