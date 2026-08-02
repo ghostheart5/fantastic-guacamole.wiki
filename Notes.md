@@ -334,10 +334,10 @@ Related Pages
 Continue learning:
 
 [[Tasks]]
-[[Habits]]
+
 [[Goals]]
 
-[[Smart Coach]]
+
 [[Our Mission]]
 [[Core Concepts]]
 Final Thought
