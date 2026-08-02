@@ -295,7 +295,7 @@ Related Pages
 [[Tasks]]
 [[Notes]]
 [[Daily Rhythms]]
-[[Missions]]
+[[Our Mission]]
 Summary
 Goals provide direction within ChronoSpark.
 
