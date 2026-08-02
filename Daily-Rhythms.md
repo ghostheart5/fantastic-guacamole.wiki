@@ -272,7 +272,7 @@ Related Pages
 [[Goals]]
 [[Tasks]]
 [[Notes]]
-[[Missions]]
+[[Our Mission]]
 [[Timeline]]
 [[Nexus]]
 [[SI Console]]
