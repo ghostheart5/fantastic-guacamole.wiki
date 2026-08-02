@@ -336,9 +336,9 @@ Continue learning:
 [[Tasks]]
 [[Habits]]
 [[Goals]]
-[[Dashboard]]
+
 [[Smart Coach]]
-[[Mission Zero]]
+[[Our Mission]]
 [[Core Concepts]]
 Final Thought
 Your memory is limited.
