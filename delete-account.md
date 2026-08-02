@@ -1,25 +1,99 @@
-Delete Account - ChronoSpark
+Account Deletion
+Last Updated: July 8, 2026
 
-Last updated: 2026-07-08
+This page explains how to request deletion of your ChronoSpark account and associated account data.
 
-To request account deletion, email support@chronospark.app from or with the
-email address connected to your ChronoSpark account.
+Overview
+ChronoSpark allows users to request permanent deletion of their account and associated cloud-linked data.
 
-How to request deletion:
-- Send an email to support@chronospark.app.
-- Use a subject such as "Account Deletion Request".
-- Include the email address connected to your account so we can verify ownership.
+If you wish to permanently delete your account, please follow the instructions below.
 
-What will be deleted:
-- Your account profile and associated account data, including cloud-linked app
-  data tied to that account.
+How To Request Account Deletion
+To request account deletion:
 
-What may be retained:
-- Limited data may be retained when necessary for legal obligations, security
-  monitoring, fraud prevention, tax and accounting requirements, dispute
-  resolution, or other compliance duties.
+Send an email to support@chronospark.app
+Use a subject line such as:
+Account Deletion Request
+Include the email address associated with your ChronoSpark account.
+This information is required to verify account ownership before any deletion request can be processed.
 
-Processing time and important notes:
-- Verified account deletion requests are completed within 30 days.
-- Deleting the app does not automatically delete your account.
-- Account deletion is permanent and may not be recoverable.
+Verification
+For security purposes, ChronoSpark may require verification that you are the owner of the account before deletion is performed.
+
+Verification helps prevent unauthorized deletion requests.
+
+What Will Be Deleted
+When a verified deletion request is approved, ChronoSpark will delete:
+
+Account profile information
+Authentication-related account records
+Cloud-linked user data associated with the account
+Connected account settings where applicable
+The goal is to remove account-related information that is no longer required to operate the service.
+
+Local Device Data
+Some data may exist only on your device.
+
+Examples may include:
+
+Cached information
+Local preferences
+Local application storage
+Offline planning data
+Removing the application from your device or clearing application storage may be required to remove locally stored information.
+
+Deleting your account does not automatically delete all locally stored device data.
+
+Information That May Be Retained
+In certain circumstances, limited information may be retained when required for:
+
+Legal compliance
+Security investigations
+Fraud prevention
+Tax and accounting obligations
+Dispute resolution
+Regulatory requirements
+Enforcement of platform policies
+Any retained information will be limited to what is reasonably necessary for those purposes.
+
+Processing Time
+Verified account deletion requests are generally completed within:
+
+30 Days
+Actual processing times may vary depending on request volume and verification requirements.
+
+Important Information
+Please review the following before submitting a deletion request:
+
+Account Deletion Is Permanent
+Deleted accounts may not be recoverable.
+
+Once account data has been removed, restoration may not be possible.
+
+App Removal Is Not Account Deletion
+Deleting or uninstalling the ChronoSpark application does not automatically remove your account.
+
+A deletion request must be submitted separately.
+
+Active Subscriptions
+If applicable, users should manage or cancel subscriptions through the appropriate platform before requesting account deletion.
+
+Examples include:
+
+Google Play
+Apple App Store
+Subscription management is controlled by the platform provider.
+
+Contact
+For account deletion requests or questions regarding data removal:
+
+Email: support@chronospark.app
+
+Summary
+If you would like your ChronoSpark account deleted:
+
+Email support@chronospark.app
+Use the subject "Account Deletion Request"
+Include the email address associated with your account
+Complete any requested verification steps
+Verified requests are typically processed within 30 days, and account deletion may be permanent and irreversible.
