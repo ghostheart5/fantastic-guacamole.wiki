@@ -1,20 +1,16 @@
-ChronoSpark Terms of Service
+# Terms of Service
 
-ChronoSpark is a productivity tool designed to assist with task management and decision-making.
+ChronoSpark's authoritative public Terms of Service are published at:
 
-The app provides suggestions based on user inputs and behavior, but all decisions are the user's responsibility.
+[https://ghostheart5.github.io/fantastic-guacamole/terms/](https://ghostheart5.github.io/fantastic-guacamole/terms/)
 
-The app is provided "as-is" without guarantees of accuracy or outcomes.
+This Wiki page is a directory reference only. It is not a separate legal agreement and does not replace the published Terms of Service.
 
-Users agree not to misuse the app or attempt to disrupt its functionality.
+## Related public routes
 
-Subscriptions and purchases, when enabled, are handled by the relevant app store.
-Purchase restoration is available only in builds where live billing has been enabled.
+- [Terms of Service](https://ghostheart5.github.io/fantastic-guacamole/terms/)
+- [Privacy Policy](https://ghostheart5.github.io/fantastic-guacamole/privacy/)
+- [Support](https://ghostheart5.github.io/fantastic-guacamole/support/)
+- [Delete an account](https://ghostheart5.github.io/fantastic-guacamole/delete-account/)
 
-ChronoSpark reserves the right to update these terms.
-
-Some account requests may require support rather than a self-service in-app action.
-
-Delete Account: https://chronospark.app/delete-account
-
-Contact: https://chronospark.app/support
+For current account, purchase, subscription, AI and decision-support, availability, account-deletion, and contact terms, use the published Terms of Service above.
