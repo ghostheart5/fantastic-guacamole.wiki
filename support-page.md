@@ -1,14 +1,25 @@
-ChronoSpark Support
+# ChronoSpark Support
 
-Last updated: 2026-06-28
+ChronoSpark's authoritative public Support page is published at:
 
-Closed testing builds may include QA-only access overrides and may not reflect final billing or account-management behavior.
+[https://ghostheart5.github.io/fantastic-guacamole/support/](https://ghostheart5.github.io/fantastic-guacamole/support/)
 
-When requesting help:
-- Include your device model and OS version.
-- Describe the screen or feature where the issue occurred.
-- State whether you used tester access or a real account.
-- Include reproduction steps or screenshots when possible.
+This Wiki page is a directory reference only. It does not replace the published Support page.
 
-Contact:
-Use the developer support contact listed in the app store listing.
+For account, purchase, privacy, tester, or technical support, use the developer contact shown on the ChronoSpark Google Play listing.
+
+## Include in a technical request
+
+- Your ChronoSpark version, device model, and Android version.
+- The feature and screen where the issue occurred.
+- Short reproduction steps and a screenshot when appropriate.
+- The sign-in provider used, if relevant.
+
+Do not send passwords, verification or recovery codes, API keys, or payment credentials.
+
+## Related public routes
+
+- [Support](https://ghostheart5.github.io/fantastic-guacamole/support/)
+- [Delete an account](https://ghostheart5.github.io/fantastic-guacamole/delete-account/)
+- [Privacy Policy](https://ghostheart5.github.io/fantastic-guacamole/privacy/)
+- [Terms of Service](https://ghostheart5.github.io/fantastic-guacamole/terms/)
