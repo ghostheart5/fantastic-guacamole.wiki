@@ -1,341 +1,157 @@
-Frequently Asked Questions (FAQ)
-General
-What is ChronoSpark?
-ChronoSpark is a personal operating system for planning, reflection, decision support, and execution.
+# Frequently Asked Questions
 
-Rather than functioning as a traditional to-do list, ChronoSpark combines planning, guidance, organization, and momentum-building tools into a connected mission-control experience.
+This page answers the practical questions people usually have when starting ChronoSpark. It explains the current product workflow and feature roles. It does not replace published account, privacy, billing, or support documentation.
 
-Who is ChronoSpark for?
-ChronoSpark is designed for people who want a structured system for:
+## On this page
 
-Planning
-Goal setting
-Daily organization
-Personal growth
-Reflection
-Decision support
-Long-term progress
-Where should I start?
-New users should begin with:
+- [Getting started](#getting-started)
+- [Planning and action](#planning-and-action)
+- [Guidance and advanced surfaces](#guidance-and-advanced-surfaces)
+- [Notifications, account, and release information](#notifications-account-and-release-information)
+- [Troubleshooting](#troubleshooting)
+
+## Getting started
+
+### What is ChronoSpark?
+
+ChronoSpark is a personal planning system that helps you capture meaningful inputs, organize scheduled action, understand your current situation, and choose a useful next step.
+
+It is more than a to-do list, but it does not replace your judgment. You decide what matters and what to do next.
+
+### Where should I start?
+
+If you are new, start with this path:
+
+```text
+Creator → Timeline → Nexus
+```
+
+1. Use [[Creator]] to create one task, goal, Daily Rhythm, or note.
+2. Use [[Timeline]] to review that item as scheduled action.
+3. Use [[Nexus]] to see your current operating state and a next-best action.
+
+You do not need a complete plan before you begin. One clear item is enough to start.
+
+### Do I need to use every feature every day?
+
+No. ChronoSpark is designed as a flexible loop, not a rigid routine. On a simple day, you might check Nexus and complete one task. On a more complex day, you might capture a new item, change a schedule, or ask for planning help.
+
+For the full model, see [[Daily Workflow]].
+
+## Planning and action
+
+### What does Nexus do?
+
+[[Nexus]] is ChronoSpark's main and home surface. It helps you understand your current operating state and identify a next-best action from the information already in your system.
+
+Treat Nexus as decision support, not an instruction that overrides your priorities or circumstances.
+
+### What is Creator?
+
+[[Creator]] is ChronoSpark's intelligent intake workspace. Use it to create and manage four core input types:
+
+- **Tasks** — specific actions to complete.
+- **Goals** — outcomes you want to work toward.
+- **Daily Rhythms** — repeatable actions and routines.
+- **Notes** — ideas, context, reflection, and information worth preserving.
+
+Start with the smallest useful version of an item. You can refine it later.
+
+### How do I choose between a task, goal, Daily Rhythm, and note?
+
+| If you need to… | Create a… | Example |
+| --- | --- | --- |
+| Complete one clear action | **Task** | Schedule a dentist appointment |
+| Work toward a broader outcome | **Goal** | Improve physical health |
+| Repeat a useful action | **Daily Rhythm** | Take a 20-minute walk every day |
+| Preserve information or context | **Note** | Meeting notes or a project idea |
+
+An item can relate to another item, but it does not need to. Keep the first version clear and useful rather than trying to model everything at once.
+
+### What are Daily Rhythms?
+
+[[Daily Rhythms]] are ChronoSpark's public name for repeatable actions and routines. Create them in Creator, then choose a recurrence: **one-time**, **every day**, or **every week**.
+
+“Habit” and “routine” can appear in older or internal implementation language. Use **Daily Rhythms** when referring to the product.
+
+### What does Timeline do?
+
+[[Timeline]] is where scheduled action is planned, reviewed, and executed in context. Creator owns the original task, goal, Daily Rhythm, or note; Timeline is its scheduling projection, not a duplicate authoring surface.
+
+Use Timeline when an item benefits from a place in time. Do not schedule work merely to make a plan look full.
+
+### What should I do when I miss an item?
+
+Review it before reacting. Ask whether the item is still useful, whether its schedule is realistic, and whether it should be rescheduled, refined, or retired.
+
+A missed item is information about the plan. It is not proof that the system—or you—failed.
+
+## Guidance and advanced surfaces
+
+### What is Smart Planner?
+
+[[Smart Planner]] provides explainable planning assistance and plan reconciliation. Use it when you want help turning current inputs into a feasible plan.
+
+Review its output before you act. Smart Planner can inform a decision; it does not make the decision for you.
+
+### What is SI Console?
+
+[[SI Console]] is the surface for deeper strategic investigation and executable guidance. Use it when the question needs more than day-to-day planning context.
+
+Its guidance depends on the information available and should be reviewed in your real-world context.
+
+### What are Trajectory Engine and Progression?
+
+**Trajectory Engine** examines explicit future scenarios, assumptions, and possible corrections. **Progression** focuses on evidence-backed advancement and leverage actions.
+
+These are optional advanced surfaces. They do not guarantee predictions, progress, or automatic outcomes. Their Wiki pages are not available yet.
+
+### Does ChronoSpark make decisions for me?
+
+No. ChronoSpark can organize context, present guidance, and surface options. You remain responsible for choosing actions, reviewing recommendations, and deciding what fits your life.
+
+## Notifications, account, and release information
+
+### How do notifications and reminders work?
+
+If your current release includes reminders, confirm both the app's reminder settings and your device's notification permissions. Device-level battery or power settings can also affect delivery.
+
+Do not rely on a reminder as the only safeguard for something critical. Check the current release notes and in-app settings for the capabilities available on your device.
+
+### Where can I find account, privacy, billing, or deletion information?
+
+Those release and policy details are being finalized separately. This FAQ intentionally does not provide procedures or promises for account deletion, data retention, billing, subscriptions, purchase restoration, or support contacts until their public documentation and channels are verified.
+
+When published, use the relevant official ChronoSpark policy or support page—not an older FAQ entry or an unverified contact address.
+
+## Troubleshooting
+
+### I cannot find something I created. What should I check?
+
+1. Confirm that you are viewing the expected feature and account context.
+2. Check whether the item was created as a task, goal, Daily Rhythm, or note.
+3. Review Timeline if you expected the item to appear as scheduled action.
+4. Restart the app before taking more disruptive steps.
+
+Avoid reinstalling the app as a first response. Depending on the release configuration, it can remove locally stored information.
+
+### The app is not behaving as expected. What should I do?
+
+First, restart the app and confirm you are using the expected account and current app version. Then check the relevant feature's settings and any available release notes.
+
+If the issue involves an account, payment, privacy request, or deletion request, wait for the official public support and policy documentation rather than sending information to an unverified address.
+
+## Related pages
 
 [[Getting Started]]
 [[Core Concepts]]
-[[Nexus]]
+[[Daily Workflow]]
 [[Creator]]
-These pages explain the foundation of the ChronoSpark experience.
-
-Nexus
-What is Nexus?
-Nexus is the primary home screen and daily briefing surface of ChronoSpark.
-
-It provides an overview of your planning environment and helps answer:
-
-What matters today?
-
-Why is Nexus the main screen?
-ChronoSpark is built around awareness and decision-making.
-
-Nexus helps surface the most important information without requiring you to navigate multiple screens.
-
-What information appears in Nexus?
-Depending on your planning data, Nexus may include:
-
-Priorities
-Goals
-Tasks
-Daily Rhythms
-Guidance
-Progress information
-Planning insights
-Creator
-What is Creator?
-Creator is the rapid-entry system used for adding information into ChronoSpark.
-
-It is designed to make capture fast and frictionless.
-
-What can I create in Creator?
-Creator currently supports:
-
-Tasks
-Goals
-Notes
-Daily Rhythms
-Why doesn't Creator have a Habit option?
-ChronoSpark uses the term Daily Rhythms instead of Habits.
-
-The concept is similar, but Daily Rhythms better reflect recurring routines and behaviors that support long-term progress.
-
-Tasks
-What is a Task?
-A Task is a specific action that needs to be completed.
-
-Examples:
-
-Call a client
-Schedule an appointment
-Complete a report
-What's the difference between a Task and a Goal?
-A Goal is a desired outcome.
-
-A Task is an action that helps achieve that outcome.
-
-Example:
-
-Goal:
-
-Launch Website
-Task:
-
-Purchase Domain Name
-Can a Goal have multiple Tasks?
-Yes.
-
-Most goals require multiple supporting tasks.
-
-ChronoSpark is designed to help connect actions to larger objectives.
-
-Notes
-What are Notes used for?
-Notes allow you to capture:
-
-Ideas
-Research
-Reflections
-Plans
-Context
-Reference information
-Are Notes different from Tasks?
-Yes.
-
-Tasks represent actions.
-
-Notes represent information.
-
-Goals
-What is a Goal?
-Goals represent desired outcomes or destinations.
-
-Examples:
-
-Improve health
-Launch a business
-Complete certification training
-How do Goals work with the rest of the app?
-Goals help provide direction for:
-
-Tasks
-Daily Rhythms
-Planning
-Smart Planner recommendations
-Timeline organization
-Daily Rhythms
-What are Daily Rhythms?
-Daily Rhythms are recurring activities and routines.
-
-Examples:
-
-Morning planning
-Daily exercise
-Evening reflection
-Why did ChronoSpark replace Habits with Daily Rhythms?
-The Daily Rhythms model better reflects how recurring behaviors fit into daily life, planning, and long-term momentum building.
-
-Do Daily Rhythms repeat automatically?
-This depends on the version of the application and available features.
-
-Daily Rhythms are designed to represent recurring behaviors and routines.
-
-Smart Planner
-What is Smart Planner?
-Smart Planner is ChronoSpark's planning intelligence system.
-
-It helps organize priorities, goals, tasks, and planning information into actionable recommendations.
-
-Does Smart Planner make decisions for me?
-No.
-
-Smart Planner provides guidance and recommendations.
-
-You remain in control of all decisions and actions.
-
-How does Smart Planner generate recommendations?
-Recommendations are based on available planning context, which may include:
-
-Goals
-Tasks
-Daily Rhythms
-Progress information
-Planning activity
-Timeline
-What is Timeline?
-Timeline is ChronoSpark's planning and sequencing environment.
-
-It helps organize work across time instead of viewing everything as a flat list.
-
-Why should I use Timeline?
-Timeline helps answer:
-
-What should happen next?
-
-What should happen later?
-
-How does this work unfold over time?
-Notifications & Reminders
-Why am I not receiving notifications?
-Check the following:
-
-Notifications are enabled in ChronoSpark
-Device notification permissions are enabled
-Battery optimization is not blocking notifications
-Reminder settings are configured correctly
-How do I enable reminders?
-Open Settings and configure reminder preferences.
-
-Notification permissions may also need to be enabled at the device level.
-
-Why are reminders important?
-Reminders help keep:
-
-Tasks
-Goals
-Daily Rhythms
-Planning activities
-visible throughout the day.
-
-Account & Profile
-Do I need an account?
-Some features may operate locally without an account, while others may require authentication depending on the build and enabled services.
-
-How do I update my profile?
-Profile information can be managed through the Profile and Settings areas of the application.
-
-How do I delete my account?
-See:
-
-[[Account Deletion]]
-
-for complete instructions.
-
-Does uninstalling the app delete my account?
-No.
-
-Uninstalling the application only removes the app from your device.
-
-Account deletion must be requested separately.
-
-Premium & Subscriptions
-Does ChronoSpark offer Premium features?
-Some builds may include Premium functionality or subscription-based features.
-
-Availability depends on the released version of the application.
-
-How do I restore purchases?
-If purchase restoration is supported in your version:
-
-Sign in with the original account.
-Open the appropriate subscription or premium section.
-Use the Restore Purchases option if available.
-Why is Premium not unlocking?
-Common causes include:
-
-Incorrect account
-Network issues
-Store synchronization delays
-Purchase verification issues
-Try refreshing the application and verifying your account.
-
-How do I cancel my subscription?
-Subscriptions are managed through the platform where the purchase was made.
-
-Examples:
-
-Google Play
-Apple App Store
-Does deleting the app cancel my subscription?
-No.
-
-Subscriptions must be cancelled through the platform that manages billing.
-
-Can I transfer my subscription to another device?
-In most cases, subscriptions follow the account used to purchase them.
-
-The same account may be required when restoring purchases.
-
-Privacy & Security
-Where is my data stored?
-Most planning information is stored locally on your device.
-
-Depending on enabled features, some information may also be processed by configured cloud services.
-
-See:
-
-[[Privacy Policy]]
-
-Does ChronoSpark use AI?
-Certain features may use AI-powered services to generate recommendations, planning assistance, and conversational responses.
-
-Does ChronoSpark sell my personal information?
-No.
-
-ChronoSpark does not sell personal information.
-
-See:
-
-[[Privacy Policy]]
-
-for details.
-
-How can I request data deletion?
-See:
-
-[[Account Deletion]]
-
-for instructions.
-
-Troubleshooting
-The app crashes on startup.
-Try:
-
-Updating to the latest version
-Restarting the device
-Reinstalling the application
-Contacting support if the issue persists
-My data is missing.
-Verify:
-
-You are using the correct account
-Cloud services are functioning normally
-Local data was not removed or reset
-Features are locked unexpectedly.
-Confirm:
-
-Account status
-Premium status
-Network connectivity
-Application version
-Notifications are not working.
-Review:
-
-Device notification permissions
-Reminder settings
-Battery optimization settings
-Support
-How do I contact support?
-For support requests, privacy inquiries, or account-related questions:
-
-Email: support@chronospark.app
-
-Related Pages
-[[Getting Started]]
-[[Core Concepts]]
 [[Nexus]]
-[[Creator]]
-[[Smart Planner]]
 [[Timeline]]
-[[Privacy Policy]]
-[[Security Policy]]
-[[Account Deletion]]
-Summary
-This FAQ answers common questions about ChronoSpark, including planning features, Smart Planner, subscriptions, notifications, privacy, security, and account management.
-
-If you cannot find the answer you need, contact support for additional assistance.
+[[Smart Planner]]
+[[SI Console]]
+[[Daily Rhythms]]
+[[Tasks]]
+[[Goals]]
+[[Notes]]
