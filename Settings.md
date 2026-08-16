@@ -1,189 +1,48 @@
-Settings
-Overview
-Settings is the control center for ChronoSpark.
+# Settings
 
-It allows you to configure how the application behaves, how it communicates with you, which permissions it can access, and how various planning features operate.
+Settings is where you manage ChronoSpark preferences, reminders, device permissions, account access, and support or legal links.
 
-The purpose of Settings is simple:
+It is a control surface, not a second place to plan or create work. Use [[Creator]] to create and manage tasks, goals, Daily Rhythms, and notes; use [[Timeline]] to plan and review scheduled action; use [[Smart Planner]] for guidance.
 
-Give you visibility and control over your ChronoSpark experience.
+## Preferences
 
-While Nexus focuses on awareness, Creator focuses on capture, and Smart Planner focuses on guidance, Settings focuses on personalization and system configuration.
+Settings can include controls for:
 
-What Is Settings?
-Settings is where you manage:
+- Language selection, including English and Spanish.
+- Dark mode.
+- Audio effects and an optional audio profile.
+- Haptic feedback.
 
-App preferences
-Notifications
-Reminders
-Voice features
-Permissions
-Account settings
-Privacy controls
-Application behavior
-It provides a centralized location for adjusting how ChronoSpark works for you.
+Language selection does not by itself mean every part of the product is fully translated.
 
-Notifications
-Notifications help ensure important information remains visible throughout the day.
+## Reminders and permissions
 
-Depending on your configuration, notifications may include:
+You can manage Reflection, goal, Daily Rhythms, and daily-planning reminders. Notification access is required before device reminders can be delivered.
 
-Task reminders
-Goal reminders
-Daily Rhythm reminders
-Planning prompts
-Reflection reminders
-System notifications
-Notifications are designed to support awareness without overwhelming users.
+Voice-enabled features may request microphone access when you choose to use them. If notification or microphone access has been denied, Settings can guide you back to your device's app settings to review that choice.
 
-Reminders
-Reminders help keep commitments visible.
+Device behavior, account state, and release configuration can affect which controls are available.
 
-Examples include:
+## Account
 
-Upcoming tasks
-Important goals
-Daily planning routines
-Reflection sessions
-Recurring activities
-Proper reminder configuration helps maintain consistency and momentum.
+Settings provides routes to Profile and identity preferences, billing or plan information, credit history, and sign out.
 
-Voice Features
-ChronoSpark may provide voice-powered functionality depending on platform support and enabled features.
+When account deletion is configured for the current build, Settings also provides a protected deletion flow for the account and synced data. For the public deletion route, see [Delete an account](https://ghostheart5.github.io/fantastic-guacamole/delete-account/).
 
-Voice-related settings may include:
+## Support and legal information
 
-Voice access
-Voice input permissions
-Microphone access
-Speech-related functionality
-These settings allow users to tailor voice features to their preferences.
+Settings provides access to the current [Privacy Policy](https://ghostheart5.github.io/fantastic-guacamole/privacy/), [Terms of Service](https://ghostheart5.github.io/fantastic-guacamole/terms/), and [Support](https://ghostheart5.github.io/fantastic-guacamole/support/).
 
-Permissions
-Some ChronoSpark features require device permissions.
+## If a reminder is not arriving
 
-Examples include:
+1. Confirm that notifications are allowed for ChronoSpark in your device settings.
+2. Confirm that the relevant reminder is enabled in Settings.
+3. Review device battery-management settings, which can delay notifications on some devices.
 
-Notifications
-Required for alerts, reminders, and planning prompts.
+## Related pages
 
-Microphone
-Required for voice-enabled features.
-
-Storage
-May be required for local content management and application functionality.
-
-Network Access
-Required for cloud-connected services, authentication, updates, and online features.
-
-Privacy Controls
-Privacy settings help users understand and manage how information is processed.
-
-Examples may include:
-
-Analytics preferences
-Connected services
-Authentication status
-Privacy-related controls
-For detailed information, see:
-
-[[Privacy Policy]]
-[[Security Policy]]
-Account Settings
-Account-related controls may include:
-
-Sign-in status
-Connected account information
-Profile management
-Authentication settings
-Account management options
-Depending on the version of ChronoSpark, available options may vary.
-
-Application Preferences
-Settings may provide access to preferences that personalize the app experience.
-
-Examples include:
-
-Theme preferences
-Accessibility settings
-Interface behavior
-Personalization options
-These controls allow users to configure ChronoSpark according to their workflow and preferences.
-
-Notification Troubleshooting
-If notifications are not appearing:
-
-Verify Notification Permissions
-Ensure notifications are allowed both in:
-
-ChronoSpark
-Device system settings
-Check Reminder Configuration
-Verify reminders are enabled for the activities you want to track.
-
-Review Battery Optimization
-Some devices may delay or suppress notifications when battery optimization features are enabled.
-
-Confirm Application Updates
-Running the latest version often resolves notification-related issues.
-
-Security And Permissions
-ChronoSpark follows a principle of requesting access only when needed for enabled functionality.
-
-Examples:
-
-Notifications for reminders
-Microphone for voice features
-Network access for connected services
-Users remain in control of these permissions and can modify them through device settings when supported.
-
-Settings And The ChronoSpark Experience
-Settings supports every major product area.
-
-Nexus
-    ↓
-Notifications
-
-Smart Planner
-    ↓
-Guidance Preferences
-
-Daily Rhythms
-    ↓
-Reminders
-
-Voice Features
-    ↓
-Permissions
-
-Account
-    ↓
-Authentication
-While most of ChronoSpark focuses on planning and execution, Settings ensures the experience is configured correctly behind the scenes.
-
-Best Practices
-For the best experience:
-
-✅ Enable notifications
-
-✅ Configure reminders for important activities
-
-✅ Review permissions periodically
-
-✅ Keep the application updated
-
-✅ Verify account information when using cloud-connected services
-
-✅ Customize preferences to match your workflow
-
-Related Pages
-[[Profile]]
-[[Notifications & Reminders]]
-[[Smart Planner]]
-[[Privacy Policy]]
-[[Security Policy]]
-[[Account Deletion]]
-Summary
-Settings is the configuration center of ChronoSpark.
-
-It provides access to notifications, reminders, permissions, voice features, privacy controls, account settings, and application preferences, helping you tailor the platform to your personal workflow and planning style.
+- [[Profile]]
+- [[Notifications & Reminders]]
+- [[Smart Planner]]
+- [[Creator]]
+- [[Timeline]]
