@@ -1,50 +1,41 @@
-Smart Planner
-Overview
-Smart Planner is ChronoSpark's planning intelligence system.
+# Smart Planner
 
-It helps transform goals, tasks, schedules, and priorities into actionable plans.
+Smart Planner is ChronoSpark's guidance-assistance surface. It helps you review the planning context available to the product and consider a useful next step for the day.
 
-Its purpose is simple:
+Smart Planner provides guidance. You decide what fits your circumstances and whether to act.
 
-Help users plan with greater clarity and confidence.
+## How to use Smart Planner
 
-What Smart Planner Does
-Smart Planner helps with:
+1. Share a current outcome, source of friction, or planning context.
+2. Review the guidance alongside your own priorities.
+3. Choose whether the suggested focus or next move is useful.
+4. Create or manage work in [[Creator]], then plan or review scheduled action in [[Timeline]] when you are ready.
 
-Priority organization
-Task planning
-Goal alignment
-Daily execution
-Strategic planning
-Planning Support
-Smart Planner evaluates your current planning environment and helps surface:
+## What guidance can include
 
-Important work
-Recommended focus areas
-Planning opportunities
-Potential bottlenecks
-Relationship To Nexus
-Nexus provides awareness.
+Depending on the information available to your account and request, Smart Planner can help you consider:
 
-Smart Planner provides planning support.
+- A possible focus for the day.
+- A next move for current tasks, goals, Daily Rhythms, or scheduled action.
+- Context that may affect a plan, such as competing commitments or available capacity.
 
-Nexus
-What is happening?
+Guidance can be unavailable, incomplete, or unsuitable for a particular situation. If it is not useful, retry with clearer context or create one task manually.
 
-Smart Planner
-What should happen next?
+## How it differs from SI Console
 
-Relationship To Timeline
-Timeline organizes effort over time.
+Smart Planner supports everyday planning guidance. [[SI Console]] is the separate surface for explainable recommendations and decision support.
 
-Smart Planner helps determine how that effort should be structured.
+They are distinct product surfaces. Use the one that best matches the question you are working through.
 
-Core Principle
-Smart Planner is not designed to replace decision-making.
+## Important boundaries
 
-It is designed to support it.
+Smart Planner does not make decisions, create commitments automatically, or guarantee an outcome. It is not a substitute for professional mental-health care.
 
-You remain in control of every decision.
+## Related pages
 
-Summary
-Smart Planner helps turn planning information into structured action, making it easier to organize priorities, execute goals, and maintain momentum.
+- [[Nexus]]
+- [[Creator]]
+- [[Timeline]]
+- [[SI Console]]
+- [[Goals]]
+- [[Daily Rhythms]]
