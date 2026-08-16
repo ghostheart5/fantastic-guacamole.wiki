@@ -1,134 +1,118 @@
-ChronoSpark Documentation
-Welcome to the official ChronoSpark documentation.
+# ChronoSpark Documentation
 
-ChronoSpark is a personal operating system for planning, reflection, decision support, and execution.
+Welcome to the ChronoSpark documentation.
 
-Built around a mission-control inspired experience, ChronoSpark helps users understand what matters, organize effort, maintain momentum, and make better decisions through a connected planning environment.
+ChronoSpark is a personal operating system for planning, reflection, decision support, and execution. Its mission-control-inspired experience helps people capture what matters, organize effort, understand their current situation, make informed decisions, and maintain meaningful progress.
 
-Start Here
-New to ChronoSpark?
+## Start Here
 
-Begin with these pages:
+New to ChronoSpark? Begin with:
 
-[[Overview]]
-[[Getting Started]]
-[[Core Concepts]]
-[[Our Mission]]
-These pages explain what ChronoSpark is, how it works, and the principles that drive the platform.
+- [[Overview]]
+- [[Getting Started]]
+- [[Core Concepts]]
+- [[Our Mission]]
 
-Core Experiences
-The ChronoSpark experience is built around four primary systems.
+These pages introduce the product, its operating model, and the principles that guide it.
 
-[[Nexus]]
-Your daily briefing and operational command center.
+## First-Use Journey
 
-Understand:
+ChronoSpark's initial activation flow is:
 
-What matters today
-Current priorities
-Active commitments
-Areas of focus
-[[Creator]]
-The rapid-entry system for capturing structured planning information.
+1. **[[Creator]]** — capture the first task, goal, note, or Daily Rhythm.
+2. **[[Timeline]]** — place the first action into an executable time context.
+3. **[[Nexus]]** — enter the operating view for current state and next-best action.
 
-Create:
+**Creator → Timeline → Nexus**
 
-Tasks
-Notes
-Goals
-Daily Rhythms
-[[SI Console]]
-The Strategic Intelligence layer of ChronoSpark.
+After activation, ChronoSpark's planning, intelligence, trajectory, and progression surfaces are available as needed. They are connected capabilities, not a mandatory linear sequence.
 
-Receive support for:
+## Core Features
 
-Planning
-Prioritization
-Decision-making
-Opportunity awareness
-[[Timeline]]
-The planning and sequencing environment.
+ChronoSpark currently has seven core features:
 
-Visualize:
+| Feature | Purpose |
+| --- | --- |
+| **[[Nexus]]** | Understand the current operating state, priorities, commitments, and next-best action. |
+| **[[Smart Planner]]** | Build explainable plans and reconcile goals, tasks, schedules, constraints, and priorities. |
+| **[[Creator]]** | Rapidly capture structured tasks, goals, notes, and Daily Rhythms. |
+| **[[SI Console]]** | Investigate complex situations and turn evidence, context, and explanations into executable guidance. |
+| **[[Timeline]]** | Organize operational history, schedules, sequencing, and execution across time. |
+| **Trajectory Engine** | Explore future scenarios, assumptions, risks, and corrective actions. |
+| **Progression** | Track evidence-backed advancement and identify actions that create meaningful leverage. |
 
-Future work
-Goals
-Milestones
-Progress over time
-Planning System
-Learn about ChronoSpark's core planning objects.
+Dedicated Wiki pages for Trajectory Engine and Progression will be linked here after those pages are created and audited.
 
-[[Tasks]]
-Actions that move work forward.
+## Supporting Surfaces
 
-[[Goals]]
-Desired outcomes and long-term direction.
+- **Profile** — identity, account context, and personal information.
+- **[[Settings]]** — preferences, permissions, notifications, privacy controls, and application configuration.
 
-[[Notes]]
-Ideas, knowledge, planning, and reflection.
+Profile and Settings support the product experience but are not separate core intelligence features.
 
-[[Daily Rhythms]]
-Recurring behaviors and routines that build consistency.
+## Core Planning Records
 
-Product Information
-Learn more about the project and its purpose.
+ChronoSpark connects four primary record types:
 
-[[Overview]]
-[[Core Concepts]]
-[[Our Mission]]
-Privacy & Security
-Important policies and account information.
+- **[[Tasks]]** — concrete actions that move work forward.
+- **[[Goals]]** — desired outcomes and longer-term direction.
+- **[[Notes]]** — ideas, knowledge, planning context, and reflection.
+- **[[Daily Rhythms]]** — recurring behaviors that build consistency over time.
 
-[[Privacy Policy]]
-[[Security Policy]]
-[[Account Deletion]]
-How ChronoSpark Works
-Creator
-    ↓
-Nexus
-    ↓
-SI Console
-    ↓
-Timeline
-    ↓
-Execution
-    ↓
-Progress
-ChronoSpark is designed to help users:
+## How the Features Work Together
 
-✅ Capture ideas quickly
+ChronoSpark does not force every situation through one rigid workflow. Its features support different parts of the operating cycle:
 
-✅ Understand priorities
+- **Creator** captures information and intent.
+- **Timeline** gives actions an operational time context.
+- **Nexus** shows the current state and the most useful next action.
+- **Smart Planner** creates and reconciles explainable plans.
+- **SI Console** supports deeper strategic investigation and decision-making.
+- **Trajectory Engine** examines possible futures and necessary corrections.
+- **Progression** measures advancement and highlights leverage.
 
-✅ Make informed decisions
+Together, these capabilities help transform information into awareness, awareness into action, and action into meaningful progress.
 
-✅ Plan future effort
+## Privacy, Security, and Account Controls
 
-✅ Maintain momentum
+- [[Privacy Policy]]
+- [[Security Policy]]
+- [[Account Deletion]]
 
-✅ Achieve meaningful goals
+## Quick Navigation
 
-Quick Navigation
-Documentation
-[[Overview]]
-[[Getting Started]]
-[[Core Concepts]]
-Core Features
-[[Nexus]]
-[[Creator]]
-[[SI Console]]
-[[Timeline]]
-Planning Objects
-[[Tasks]]
-[[Goals]]
-[[Notes]]
-[[Daily Rhythms]]
-Platform Information
-[[Our Mission]]
-[[Privacy Policy]]
-[[Security Policy]]
-[[Account Deletion]]
-Welcome to ChronoSpark
-ChronoSpark is more than a task manager.
+### Product Fundamentals
 
-It is a connected planning system designed to help transform information into awareness, awareness into action, and action into meaningful progress.
+- [[Overview]]
+- [[Getting Started]]
+- [[Core Concepts]]
+- [[Our Mission]]
+- [[Daily Workflow]]
+
+### Available Feature Guides
+
+- [[Nexus]]
+- [[Smart Planner]]
+- [[Creator]]
+- [[SI Console]]
+- [[Timeline]]
+- [[Settings]]
+
+### Planning Records
+
+- [[Tasks]]
+- [[Goals]]
+- [[Notes]]
+- [[Daily Rhythms]]
+
+### Help and Project Information
+
+- [[FAQ]]
+- [[Troubleshooting]]
+- [[Notifications & Reminders]]
+- [[Roadmap]]
+- [[Release Notes]]
+
+## Welcome to ChronoSpark
+
+ChronoSpark is more than a task manager. It is a connected planning and decision-support system designed to help people understand what matters, act with clarity, and build durable momentum.
