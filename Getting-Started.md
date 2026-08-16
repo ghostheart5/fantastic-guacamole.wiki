@@ -1,218 +1,97 @@
-Getting Started
-Welcome to ChronoSpark
-ChronoSpark is a personal operating system for planning, reflection, decision support, and execution.
+# Getting Started
 
-Unlike traditional task managers, ChronoSpark is designed around a mission-control experience that helps you understand what matters, organize your efforts, and maintain momentum over time.
+Welcome to ChronoSpark. You do not need a perfect plan to begin. Start with one real item that matters to you, then let the system help you place it in context.
 
-This guide will help you understand the core areas of the app and establish your first workflow.
+ChronoSpark supports planning and action; it does not replace your judgment. You decide what matters, what is realistic, and what to do next.
 
-Your First Day In ChronoSpark
-ChronoSpark is organized around four primary experiences:
+## Your first 10 minutes
 
-Nexus
-Creator
-SI Console
-Timeline
-Together, these systems help you capture information, understand priorities, plan effectively, and move forward consistently.
+The first-time path is:
 
-Start With Nexus
-Nexus is your daily command center.
+```text
+Creator → Timeline → Nexus
+```
 
-It is the first place you should visit when opening the app.
+### 1. Create one real item in Creator
 
-Nexus provides a high-level view of:
+Open [[Creator]] and choose the smallest useful thing you want to capture today. You can create:
 
-Current priorities
-Active goals
-Upcoming work
-Daily rhythms
-System guidance
-Key focus areas
-The purpose of Nexus is simple:
+- A **Task** for one concrete action, such as “Schedule a dentist appointment.”
+- A **Goal** for a broader outcome, such as “Improve physical health.”
+- A **Daily Rhythm** for a repeatable action, such as “Walk for 10 minutes every day.”
+- A **Note** for an idea, context, or reflection worth keeping.
 
-Help you understand what matters today.
+One item is enough. Do not create filler tasks or a complete system just to get started.
 
-Most users begin their day here.
+### 2. Review it in Timeline
 
-Capture Information With Creator
-Creator is ChronoSpark's rapid-entry system.
+After you save your first item, open [[Timeline]] to review it as scheduled action. Choose a date only when putting the item in time will help you act on it.
 
-Whenever you need to add something to the system, Creator is the fastest way to do it.
+Timeline helps you plan, review, and execute scheduled action. It is not a second place to create the same task, goal, Daily Rhythm, or note.
 
-You can create:
+### 3. Use Nexus to choose the next useful action
 
-Tasks
-Notes
-Goals
-Daily Rhythms
-Creator is designed to remove friction between having an idea and recording it.
+Open [[Nexus]] to see your current operating state and a next-best action. Start with the action that is meaningful and realistic now.
 
-Examples:
+Nexus provides context for a decision. It does not override your priorities or circumstances.
 
-Create a Task
-Schedule dentist appointment
-Create a Note
-Ideas for project redesign
-Create a Goal
-Complete certification program
-Create a Daily Rhythm
-Morning planning review
-Understand Guidance Through SI Console
-SI Console is ChronoSpark's guidance layer.
+## Choose the right first item
 
-It takes your current planning context and helps frame priorities, opportunities, and next actions.
+| If you want to… | Start with… | Example |
+| --- | --- | --- |
+| Finish one action | **Task** | Send the project proposal |
+| Work toward a broader outcome | **Goal** | Complete a certification |
+| Build a repeatable pattern | **Daily Rhythm** | Review tomorrow's priorities each evening |
+| Save information for later | **Note** | Questions for the next meeting |
 
-Think of SI Console as your mission-control advisor.
+Keep the first version simple. You can add details, related items, and schedules later when they help.
 
-It helps answer questions like:
+## What comes after setup?
 
-What deserves attention?
-What is most important right now?
-Where should I focus next?
-What might I be overlooking?
-SI Console helps support decisions without taking control away from the user.
+After the first item and Timeline review, use the parts of ChronoSpark that help with your actual situation:
 
-Plan With Timeline
-Timeline helps organize effort over time.
+- Use [[Creator]] whenever something new needs a home in the system.
+- Use [[Timeline]] when work benefits from a place in time.
+- Use [[Nexus]] to reconnect with your current state and next useful action.
+- Use [[Smart Planner]] when you want explainable planning assistance or help reconciling a plan.
+- Use [[SI Console]] when you need a deeper strategic investigation or executable guidance.
 
-It allows you to think beyond individual tasks and view work as part of a larger sequence.
+Smart Planner and SI Console are optional. Review any guidance before acting; no recommendation replaces your judgment.
 
-Timeline can help you visualize:
+## Advanced surfaces
 
-Upcoming work
-Milestones
-Long-term objectives
-Planned effort
-Progress over time
-The focus is not simply on what needs to happen.
+ChronoSpark also includes two advanced surfaces:
 
-The focus is on when and in what order it should happen.
+- **Trajectory Engine** examines explicit future scenarios, assumptions, and corrections.
+- **Progression** focuses on evidence-backed advancement and leverage actions.
 
-Understanding The Core Building Blocks
-ChronoSpark uses several core planning objects.
+You do not need either surface to complete initial setup. Their Wiki pages are not available yet.
 
-Tasks
-Tasks are individual actions that can be completed.
+## Keep the workflow flexible
 
-Examples:
+ChronoSpark is not a rigid daily routine. On some days, you may capture one task and act on it. On others, you may need to revise a schedule, reflect on a note, or use planning assistance.
 
-Send project proposal
-Complete workout
-Pay utility bill
-Tasks drive execution.
+A useful ongoing loop is:
 
-Notes
-Notes capture information, ideas, planning, and reflection.
+```text
+Notice → choose → act → capture → review → adjust
+```
 
-Examples:
+If an item no longer fits, reschedule, refine, or retire it. A missed item is information about your plan—not proof that you have failed.
 
-Research notes
-Meeting summaries
-Personal thoughts
-Project planning
-Notes provide context.
+For a fuller example, see [[Daily Workflow]].
 
-Goals
-Goals define desired outcomes.
+## Learn more
 
-Examples:
-
-Launch a business
-Improve health
-Learn a new skill
-Goals provide direction.
-
-Daily Rhythms
-Daily Rhythms represent recurring activities or routines.
-
-Examples:
-
-Morning planning
-Daily exercise
-Evening review
-Daily Rhythms create consistency.
-
-A Simple First Workflow
-If you're new to ChronoSpark, start here:
-
-Step 1
-Open Creator and create:
-
-1 Goal
-3 Tasks
-1 Note
-1 Daily Rhythm
-Step 2
-Open Nexus and review your current planning state.
-
-Identify:
-
-Today's priorities
-Active commitments
-Areas needing attention
-Step 3
-Visit SI Console.
-
-Review guidance and recommendations related to your planning context.
-
-Step 4
-Use Timeline to organize future work and milestones.
-
-Step 5
-Begin executing your highest-priority task.
-
-Daily Workflow
-Many users follow a simple cycle:
-
-Morning
-Review Nexus
-Check priorities
-Review goals
-Plan the day
-Throughout The Day
-Complete tasks
-Capture notes
-Update progress
-Maintain daily rhythms
-Evening
-Review accomplishments
-Reflect on progress
-Adjust plans
-Prepare for tomorrow
-This routine helps maintain awareness and momentum.
-
-Product Philosophy
-ChronoSpark is built around a simple idea:
-
-Capture
-    ↓
-Plan
-    ↓
-Execute
-    ↓
-Reflect
-    ↓
-Improve
-The goal is not to manage more information.
-
-The goal is to make better decisions and maintain forward progress.
-
-Recommended Next Pages
-Continue exploring:
-
-[[Overview]]
 [[Core Concepts]]
-[[Nexus]]
+[[FAQ]]
+[[Daily Workflow]]
 [[Creator]]
-[[SI Console]]
 [[Timeline]]
-[[Goals]]
+[[Nexus]]
+[[Smart Planner]]
+[[SI Console]]
 [[Tasks]]
-[[Notes]]
+[[Goals]]
 [[Daily Rhythms]]
-Summary
-ChronoSpark is designed to help you understand what matters, organize your efforts, and maintain momentum.
-
-Start by capturing information through Creator, reviewing your priorities in Nexus, using SI Console for guidance, and managing future effort through Timeline.
-
-Everything else builds from there.
+[[Notes]]
