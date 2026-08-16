@@ -1,199 +1,76 @@
-ChronoSpark Overview
-What Is ChronoSpark?
-ChronoSpark is a personal operating system designed for planning, reflection, decision support, and execution.
+# ChronoSpark Overview
 
-Rather than functioning as a traditional task manager, ChronoSpark acts as a mission-control environment that helps users understand priorities, maintain momentum, and coordinate their daily activities from a single workspace.
+ChronoSpark is a planning and decision-support system for people who want to understand the day, decide the next move, and maintain momentum through deliberate action and reflection.
 
-The platform combines structured planning, intelligent guidance, rapid capture workflows, and timeline-based organization into a unified experience.
+It connects planning inputs, scheduled work, and available guidance without treating every signal as an automatic conclusion. The user remains responsible for the choices they make.
 
-Its purpose is simple:
+## The product flow
 
-Help users understand what matters, decide what to do next, and maintain forward momentum.
+ChronoSpark supports a practical working sequence:
 
-Product Vision
-ChronoSpark is built around the idea that productivity tools should do more than store information.
+1. **Orient in Nexus** — review the connected context that is available now.
+2. **Create in Creator** — capture and manage tasks, goals, Daily Rhythms, and notes.
+3. **Plan in Timeline** — plan and review scheduled action.
+4. **Act deliberately** — follow through on the commitment you chose.
+5. **Reflect and adjust** — retain useful context and choose the next change intentionally.
 
-Modern planning often becomes fragmented across notes, task lists, calendars, reminders, and goal trackers.
+This is a planning cycle, not a promise that every day will be predictable or optimized.
 
-ChronoSpark brings these elements together into an integrated operating environment that helps transform information into action.
+## Core surfaces
 
-The experience is designed to feel like a personal command center rather than a collection of disconnected tools.
+### Nexus
 
-Core Experience
-The application revolves around four primary product experiences:
+[[Nexus]] is the main and home surface. It helps you orient to connected planning state and choose what deserves attention next.
 
-Nexus
-The central daily briefing and operational dashboard.
+### Creator
 
-Nexus helps users quickly understand:
+[[Creator]] is where you create and manage planning inputs: tasks, goals, Daily Rhythms, and notes. A Note can capture context without automatically becoming a commitment.
 
-What matters today
-Current priorities
-Active commitments
-Progress and momentum
-Recommended areas of focus
-Nexus serves as the primary home experience within ChronoSpark.
+### Timeline
 
-Creator
-The rapid-entry system for capturing structured information.
+[[Timeline]] is where you plan and review scheduled action. Creator owns the inputs; Timeline is their scheduling projection, not a second authoring surface.
 
-Creator allows users to quickly create:
+### Smart Planner
 
-Tasks
-Notes
-Goals
-Daily Rhythms
-The objective is to reduce friction between intention and action.
+[[Smart Planner]] provides guidance assistance when you want help working through an available planning context. Its output is guidance to evaluate.
 
-SI Console
-The strategic guidance layer of ChronoSpark.
+### SI Console
 
-SI Console transforms planning context into actionable guidance and coaching.
+[[SI Console]] is an explainable recommendation and decision surface for deeper investigation. It can help you examine relevant context, limits, and options without replacing your judgment.
 
-It helps users evaluate:
+### Trajectory Engine and Progression
 
-Priorities
-Opportunities
-Decisions
-Focus areas
-Strategic next steps
-SI Console is designed as a mission-control environment for personal decision support.
+Trajectory Engine examines forward-looking scenarios and corrections. Progression focuses on evidence-backed advancement and leverage actions. Both are intended to support deliberate direction-setting, not guarantee a particular future.
 
-Timeline
-The planning and sequencing layer.
+## Planning inputs
 
-Timeline helps users visualize work across time by organizing:
+ChronoSpark uses four primary Creator-owned inputs:
 
-Tasks
-Milestones
-Goals
-Planned effort
-The focus is on understanding progression and sequencing rather than managing static lists.
+| Input | Purpose |
+| --- | --- |
+| **Task** | A specific action you intend to complete. |
+| **Goal** | An outcome you are working toward. |
+| **Daily Rhythm** | A repeatable action or routine you want to practice consistently. |
+| **Note** | Context, information, research, ideas, decisions, and reflection. |
 
-Core Planning Objects
-ChronoSpark is built around several key planning concepts.
+These inputs can support one another, but they do not automatically convert into a plan, recommendation, or scheduled action.
 
-Tasks
-Concrete actions that can be completed.
+## Guidance and control
 
-Examples:
+ChronoSpark is designed to make context easier to work with, not to make decisions on your behalf. Smart Planner and SI Console may help you explore what is available, while you decide whether to act, defer, revise, or seek more information.
 
-Finish project proposal
-Schedule an appointment
-Complete a workout
-Notes
-Lightweight captures for information, ideas, planning, and reflection.
+ChronoSpark is not professional medical, legal, financial, or emergency advice. It does not guarantee productivity, momentum, or personal outcomes.
 
-Examples:
+## Related pages
 
-Meeting notes
-Personal insights
-Research findings
-Goals
-Desired outcomes that provide direction and long-term focus.
-
-Examples:
-
-Launch a business
-Improve fitness
-Complete a certification
-Daily Rhythms
-Recurring behaviors and routines that help maintain consistency over time.
-
-Examples:
-
-Morning planning review
-Daily exercise
-Evening reflection
-Daily Rhythms replace traditional habit tracking terminology and provide a clearer representation of recurring behaviors.
-
-Missions
-Higher-level initiatives that group related work into meaningful objectives.
-
-Missions help organize effort around larger outcomes.
-
-How ChronoSpark Works
-ChronoSpark operates through a continuous planning cycle.
-
-Capture
-    ↓
-Organize
-    ↓
-Plan
-    ↓
-Execute
-    ↓
-Reflect
-    ↓
-Adjust
-    ↓
-Repeat
-Information enters the system through Creator.
-
-Context is surfaced through Nexus.
-
-Guidance is delivered through SI Console.
-
-Execution is organized through Timeline.
-
-This cycle helps maintain awareness, focus, and momentum.
-
-Product Principles
-Clarity Over Complexity
-Important information should be easy to understand and immediately visible.
-
-Action Over Organization
-Planning exists to support execution, not create additional work.
-
-Guidance Without Friction
-The system should provide useful recommendations without overwhelming the user.
-
-Momentum Over Perfection
-Progress is built through consistent forward movement, not flawless execution.
-
-One Connected System
-Tasks, Notes, Goals, Daily Rhythms, Planning, and Guidance should work together rather than exist as isolated features.
-
-Platform Architecture
-ChronoSpark is built using a layered architecture designed to separate presentation, state management, business logic, and data access.
-
-UI Layer
-    ↓
-State & Providers
-    ↓
-Repositories & Data Access
-    ↓
-Services & Integrations
-    ↓
-Domain & Engine Logic
-This structure helps maintain scalability, testability, and long-term maintainability.
-
-Technology Stack
-Core technologies currently include:
-
-Flutter
-Dart
-Riverpod
-Material 3
-Firebase
-Supabase
-SharedPreferences
-Local persistence systems
-Notification and reminder services
-The application uses custom mission-control inspired visuals, animated interfaces, and provider-driven architecture to support a responsive user experience.
-
-Who ChronoSpark Is For
-ChronoSpark is designed for people who want more than a simple task list.
-
-It is built for users who need a system for:
-
-Personal planning
-Goal management
-Daily organization
-Structured reflection
-Strategic decision support
-Long-term momentum building
-Summary
-ChronoSpark is a mission-control inspired personal operating system that combines planning, execution, guidance, and reflection into a single connected experience.
-
-Through Nexus, Creator, SI Console, and Timeline, the platform helps users understand what matters, decide where to focus, and maintain meaningful progress over time.
+- [[Our Mission]]
+- [[Core Concepts]]
+- [[Nexus]]
+- [[Creator]]
+- [[Daily Workflow]]
+- [[Timeline]]
+- [[Smart Planner]]
+- [[SI Console]]
+- [[Notes]]
+- [[Goals]]
+- [[Daily Rhythms]]
