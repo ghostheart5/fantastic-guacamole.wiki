@@ -1,207 +1,95 @@
-Nexus
-Overview
-Nexus is the primary workspace of ChronoSpark.
+# Nexus
 
-It serves as the central daily briefing surface and acts as the user's command center for planning, awareness, and execution.
+Nexus is ChronoSpark's home surface for understanding your **current operating state** and choosing a **next-best action**. It brings relevant planning context together so you can make a decision without treating every signal as equally urgent.
 
-The purpose of Nexus is simple:
+Nexus supports your judgment. It does not make decisions for you or replace what you know about your life and responsibilities.
 
-Help you understand what matters today.
+## When to use Nexus
 
-Rather than forcing users to navigate multiple screens to understand their current situation, Nexus brings together priorities, progress, planning context, and system guidance into a single focused experience.
+For a new user, the setup path is:
 
-Nexus is designed to feel less like a traditional home screen and more like a personal mission-control center.
+```text
+Creator → Timeline → Nexus
+```
 
-What Is Nexus?
-Nexus is the first place users should check when starting their day.
+After setup, use Nexus whenever you want to reconnect with what is current, what needs attention, and what a useful next move could be. It is not limited to a morning briefing or a fixed daily routine.
 
-It provides a high-level view of:
+## What Nexus helps you understand
 
-Current priorities
-Active tasks
-Goal progress
-Daily rhythms
-Planning context
-System guidance
-Recommended next actions
-Nexus exists to reduce friction between planning and execution.
+Nexus can bring together current signals from across ChronoSpark, including:
 
-The Daily Briefing Surface
-The primary role of Nexus is to deliver a daily briefing.
+- A current operating decision and next-best action.
+- Relevant warnings, risks, or conditions that may need attention.
+- Recent progress and connected planning context.
+- The availability and health of connected feature signals.
+- Whether the system is ready, still loading, partially available, offline, or needs recovery.
 
-Instead of presenting large amounts of disconnected information, Nexus focuses on answering a few critical questions:
+The exact information depends on the inputs and evidence available in your system.
 
-What matters today?
-What requires attention?
-What is currently in progress?
-What should happen next?
-Where should effort be focused?
-The goal is clarity, not information overload.
+## Use the operating state before acting
 
-Mission Control For Personal Momentum
-ChronoSpark is designed around the idea of personal momentum.
+Start with the operating state and any stated limitations. A useful sequence is:
 
-Nexus acts as the operational layer that helps maintain that momentum.
+1. Read the current next-best action and the context behind it.
+2. Check whether Nexus reports a partial, offline, or unavailable state.
+3. Choose the action that is realistic and meaningful now.
+4. Open another surface only when it helps: capture, schedule, plan, investigate, compare scenarios, or review advancement.
 
-It provides visibility into:
+If a signal is missing, stale, or unavailable, do not assume Nexus has complete context. Verify the underlying information or work from the evidence you do have.
 
-Planned work
-Open commitments
-Active goals
-Progress trends
-Daily execution
-This allows users to quickly assess their current direction and make informed decisions.
+## How Nexus connects the product
 
-How Nexus Fits Into ChronoSpark
-ChronoSpark contains several major product areas.
+```text
+Creator inputs + Timeline context + planning and strategic signals
+                         ↓
+       Nexus: current operating state + next-best action
+                         ↓
+                Your reviewed decision and action
+```
 
-Nexus sits at the center of those experiences.
+Nexus is a decision hub, not a duplicate authoring or scheduling surface.
 
-             Nexus
-                │
-    ┌───────────┼───────────┐
-    │           │           │
- Creator    SI Console   Timeline
-    │           │           │
-    └───────────┼───────────┘
-                │
-      Tasks • Goals • Notes
-         • Daily Rhythms
-While each feature serves a different purpose, Nexus is where they come together.
+| Surface | How it connects to Nexus |
+| --- | --- |
+| [[Creator]] | Supplies tasks, goals, Daily Rhythms, and notes as structured inputs. Nexus reads relevant context; Creator remains the place to create and manage those inputs. |
+| [[Timeline]] | Provides scheduled and operational context. Timeline remains the place to plan, review, and execute scheduled action. |
+| [[Smart Planner]] | Provides explainable planning assistance and plan reconciliation when you want a feasible plan. |
+| [[SI Console]] | Supports deeper strategic investigation and executable guidance when the question needs more context. |
+| Trajectory Engine | Provides explicit future scenarios, assumptions, and corrections. Its Wiki page is not available yet. |
+| Progression | Provides evidence-backed advancement and leverage context. Its Wiki page is not available yet. |
 
-Relationship To Creator
-Creator is designed for rapid input.
+## Nexus and Momentum
 
-It allows users to quickly create:
+Nexus can surface Momentum and Pressure as operating signals. They can help you notice current conditions, but they are not personal judgments or guaranteed forecasts.
 
-Tasks
-Goals
-Notes
-Daily Rhythms
-Creator focuses on capture.
+If pressure is high or momentum is low, the best next action may be smaller, lighter, or focused on recovery. Use the signal to adjust the plan rather than forcing intensity.
 
-Nexus focuses on awareness.
+For more detail, see [[Momentum]].
 
-A user creates information through Creator and then monitors and acts on that information through Nexus.
+## What Nexus is not
 
-Relationship To SI Console
-The SI Console provides strategic guidance and coaching.
+Nexus is not:
 
-Nexus provides situational awareness.
+- A replacement for Creator, Timeline, or the other product surfaces
+- A guarantee that every connected signal is current or available
+- A mandatory daily checklist
+- A source of instructions that override your judgment
+- A standalone prediction or progress score
 
-Together they form the command layer of ChronoSpark.
+Its purpose is clarity: help you see the most useful current context, then decide what to do next.
 
-Nexus Answers:
-What is happening?
-SI Console Answers:
-What should I do about it?
-This combination helps transform information into actionable decisions.
+## Related pages
 
-Relationship To Timeline
-Timeline focuses on sequencing effort across time.
-
-It allows users to visualize:
-
-Upcoming work
-Milestones
-Planned activity
-Time-based execution
-Nexus provides the current operational picture.
-
-Timeline provides the future planning picture.
-
-Core Information Areas
-Nexus may surface information from multiple systems, including:
-
-Tasks
-Current responsibilities and actions.
-
-Goals
-Long-term objectives and progress indicators.
-
-Notes
-Supporting information, context, and captured ideas.
-
-Daily Rhythms
-Recurring behaviors that reinforce consistency.
-
-Guidance
-Recommendations and planning insights generated by the system.
-
-Daily Workflow
-A typical daily workflow begins in Nexus.
-
-Morning
-Review:
-
-Current priorities
-Important commitments
-Goal status
-Planning recommendations
-Throughout The Day
-Monitor:
-
-Progress
-Completed work
-Emerging priorities
-Focus areas
-Evening
-Reflect on:
-
-Accomplishments
-Missed items
-Progress toward goals
-Planning adjustments for tomorrow
-Design Philosophy
-Nexus follows several core design principles.
-
-Clarity First
-Important information should be immediately visible.
-
-Action Oriented
-Information should lead to decisions and execution.
-
-Reduced Clutter
-Only the most relevant information should compete for attention.
-
-Momentum Focused
-Users should always understand how current actions connect to long-term progress.
-
-System Awareness
-The user should be able to understand their current planning state without navigating multiple screens.
-
-The Nexus Role
-Within ChronoSpark, Nexus is not simply a dashboard.
-
-It is the operational center of the application.
-
-It transforms:
-
-Information
-    ↓
-Awareness
-    ↓
-Focus
-    ↓
-Action
-    ↓
-Progress
-The purpose is not to track activity.
-
-The purpose is to help users make better decisions about where their effort should go next.
-
-Related Pages
-[[Creator]]
-[[SI Console]]
-[[Timeline]]
-[[Tasks]]
-[[Goals]]
-[[Notes]]
-[[Daily Rhythms]]
 [[Getting Started]]
-Summary
-Nexus is the central daily briefing experience of ChronoSpark.
-
-It provides a mission-control view of your current planning environment, helping you quickly understand priorities, progress, and opportunities for action.
-
-If Creator is where information enters the system and SI Console is where guidance is generated, Nexus is where everything comes together.
+[[Daily Workflow]]
+[[Core Concepts]]
+[[Creator]]
+[[Timeline]]
+[[Smart Planner]]
+[[SI Console]]
+[[Momentum]]
+[[Goals]]
+[[Tasks]]
+[[Daily Rhythms]]
+[[Notes]]
+[[FAQ]]
