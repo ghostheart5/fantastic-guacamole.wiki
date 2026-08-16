@@ -1,314 +1,113 @@
-Goals
-Overview
-Goals represent desired outcomes within ChronoSpark.
+# Goals
 
-They define where effort is being directed and provide long-term context for planning, execution, and decision-making.
+Goals are broader outcomes worth working toward. They give your actions direction without requiring you to know every step before you begin.
 
-While tasks focus on actions and daily rhythms focus on recurring behaviors, goals focus on results.
+Use a goal when you can describe a meaningful result, not just the next thing to do.
 
-Goals answer a simple question:
+## Create a Goal in Creator
 
-What am I trying to achieve?
+Goals are a Creator-owned input type. In [[Creator]], choose **Goal**, give it a clear outcome-focused title, and save the smallest useful version.
 
-A goal provides direction for work, planning, and strategic decisions throughout the system.
+Examples:
 
-What Is A Goal?
-A goal is a target outcome.
+- Complete a professional certification
+- Improve physical health
+- Publish a portfolio website
+- Save for a planned expense
+- Learn a new skill
 
-It represents something you want to accomplish, improve, create, or complete.
+You can refine a goal later. Starting with a clear direction is more useful than waiting for a perfect plan.
 
-Examples include:
+## Goals, tasks, Daily Rhythms, and notes
 
-Launch a business
-Improve physical health
-Complete a certification
-Save for a house
-Publish a book
-Learn a new skill
-Goals describe the destination.
+Each input type serves a different purpose.
 
-They do not describe the steps required to reach it.
+| Type | Use it for | Example |
+| --- | --- | --- |
+| **Goal** | A broader outcome | Complete a professional certification |
+| **Task** | One concrete action | Choose a course |
+| **Daily Rhythm** | A repeatable action | Study for 20 minutes each weekday |
+| **Note** | Context or information | Questions to research before enrolling |
 
-Goals In ChronoSpark
-Goals are one of the core planning objects within ChronoSpark.
+Goals can be supported by tasks, Daily Rhythms, and notes, but they do not need all three. Add only the support that helps you move forward.
 
-They work alongside:
+## Turn direction into a next action
 
-Tasks
-Notes
-Daily Rhythms
-Missions
-Timeline
-SI Console
-Together, these systems transform a desired outcome into executable action.
+After you create a goal, ask one practical question:
 
-Mission
-    ↓
-Goal
-    ↓
-Tasks
-    ↓
-Execution
-Goals provide direction for the entire process.
+> What is the smallest useful action I can take next?
 
-Goals vs Tasks
-Goals and tasks serve different purposes.
+For example:
 
-Goal
-Launch Personal Website
-Tasks
-Register Domain
-Design Homepage
-Write About Page
-Deploy Site
-The goal defines success.
+```text
+Goal: Publish a portfolio website
+Next task: Choose one project to feature
+Supporting note: Collect examples and links
+Daily Rhythm: Spend 20 minutes improving the portfolio on weekdays
+```
 
-The tasks define the work.
+The goal provides direction. The next action gives you something you can actually do now.
 
-Goals should not be written as individual actions.
+## Schedule and review in Timeline
 
-Goals vs Daily Rhythms
-Daily Rhythms represent recurring behaviors.
+Use [[Timeline]] when a supporting action benefits from a place in time. Timeline helps you plan, review, and execute scheduled action; it does not replace Creator as the place where goals and their supporting inputs are authored.
 
-Goals represent outcomes.
+Avoid turning every goal into a crowded schedule. Schedule the actions that need timing, then review and adjust as reality changes.
 
-Goal
-Improve Physical Health
-Daily Rhythms
-Exercise Daily
-Drink More Water
-Morning Walk
-A rhythm supports a goal.
+## Use goals across ChronoSpark
 
-A goal gives the rhythm purpose.
+- [[Nexus]] can use the goals and other inputs in your system as context for your current operating state and next-best action.
+- [[Smart Planner]] can provide explainable planning assistance when you want help reconciling available inputs into a feasible plan.
+- [[SI Console]] can consider relevant goal context for deeper strategic investigation and executable guidance.
+- Trajectory Engine can examine future scenarios, assumptions, and corrections using broader system context.
+- Progression focuses on evidence-backed advancement and leverage actions.
 
-Goals vs Missions
-Missions are larger strategic efforts.
+These surfaces are optional and do not guarantee a recommendation, a schedule, measurable progress, or completion. Review any guidance before acting and decide what fits your situation.
 
-Goals often exist inside a mission.
+## Write useful goals
 
-Mission
-Build A Successful Business
-Goals
-Launch Website
-Acquire First Customer
-Create Marketing Plan
-Develop Product
-Missions organize multiple goals into a larger objective.
+Useful goals are clear enough to guide a next action and flexible enough to adapt.
 
-Goals organize work inside that mission.
+| Less useful | More useful |
+| --- | --- |
+| Be better at business | Launch a small freelance service |
+| Get healthier | Build a sustainable walking routine |
+| Learn more | Complete an introductory course in a topic I care about |
 
-Why Goals Matter
-Goals help ChronoSpark understand what is important.
+You do not need to force a deadline, percentage, or detailed hierarchy into every goal. Add detail when it helps you make a better decision or take a useful next step.
 
-Without goals, planning becomes reactive.
+## Review and adjust
 
-With goals, planning becomes intentional.
+Revisit a goal when circumstances change or the next step is unclear:
 
-Goals help:
+- Is this still an outcome I care about?
+- What evidence tells me it is moving forward—or not?
+- Is there one action I can take now?
+- Does the plan need to be simplified, revised, or paused?
 
-Prioritize work
-Organize effort
-Clarify direction
-Support decision-making
-Connect daily activity to larger outcomes
-Goals act as the strategic layer of planning.
+Changing or retiring a goal can be the right decision. It is not a failure to update your direction with new information.
 
-Creating Effective Goals
-Strong goals are:
+## What goals are not
 
-Clear
-Specific
-Meaningful
-Actionable
-Relevant
-Avoid:
+Goals are not:
 
-Be Better At Business
-Prefer:
+- A required parent for every task or Daily Rhythm
+- A promise that ChronoSpark will automatically measure progress
+- A rigid lifecycle or mandatory hierarchy
+- A substitute for choosing a realistic next action
 
-Launch My Freelance Business
-Avoid:
+“Mission” may appear as strategic context elsewhere in ChronoSpark, but it is not a required Goal parent, Creator record type, or dedicated Goal screen.
 
-Get Healthy
-Prefer:
+## Related pages
 
-Lose 15 Pounds By December
-Specific goals create clearer planning opportunities.
-
-Breaking Goals Into Action
-A goal becomes useful when it is connected to execution.
-
-Example:
-
-Goal
-Publish A Book
-Supporting Tasks
-Create Outline
-Write First Chapter
-Complete Draft
-Edit Manuscript
-Publish Final Version
-Supporting Notes
-Research
-Story Ideas
-Character Information
-Supporting Daily Rhythms
-Write For 30 Minutes Daily
-This is how ChronoSpark transforms objectives into progress.
-
-Goals In Nexus
-Nexus uses goals to provide context for daily planning.
-
-Goals help Nexus identify:
-
-Important work
-Areas of focus
-Strategic priorities
-Active commitments
-This helps Nexus answer:
-
-What matters today?
-
-Goals influence how planning information is surfaced throughout the application.
-
-Goals In SI Console
-SI Console uses goals as part of its guidance framework.
-
-Goals help provide context for:
-
-Recommendations
-Priorities
-Planning suggestions
-Decision support
-Without goals, guidance lacks direction.
-
-Goals provide that direction.
-
-Goals In Timeline
-Timeline helps organize work around goals.
-
-Timeline allows users to visualize:
-
-Milestones
-Progression
-Dependencies
-Planned effort
-A goal may exist for months.
-
-Timeline helps break that goal into manageable phases.
-
-Measuring Progress
-Progress helps determine whether effort is moving in the desired direction.
-
-Examples include:
-
-0% Complete
-25% Complete
-50% Complete
-75% Complete
-Completed
-Progress tracking creates visibility and accountability.
-
-Small improvements become easier to recognize.
-
-Goal Reviews
-Goals should be reviewed regularly.
-
-Questions to consider:
-
-Is this goal still important?
-Am I making progress?
-What is blocking progress?
-What should happen next?
-Are my tasks aligned with this goal?
-Regular reviews help maintain focus and relevance.
-
-Common Goal Mistakes
-Creating Goals Without Tasks
-Goals require execution.
-
-Without action, goals remain ideas.
-
-Too Many Active Goals
-Excessive goals create competing priorities.
-
-Focus improves when attention is intentional.
-
-Never Reviewing Progress
-A forgotten goal rarely succeeds.
-
-Review creates awareness.
-
-Confusing Tasks With Goals
-A goal is an outcome.
-
-A task is an action.
-
-Understanding the difference improves planning quality.
-
-The Goal Lifecycle
-Within ChronoSpark, goals typically move through a simple lifecycle:
-
-Created
-    ↓
-Planned
-    ↓
-Active
-    ↓
-Progressing
-    ↓
-Completed
-This lifecycle helps transform vision into achievement.
-
-How Goals Support The System
-Goals connect every major planning feature.
-
-Goals
-    ↓
-Nexus Awareness
-
-Goals
-    ↓
-SI Console Guidance
-
-Goals
-    ↓
-Timeline Planning
-
-Goals
-    ↓
-Task Execution
-
-Goals
-    ↓
-Daily Rhythms
-They provide the strategic foundation that ties the system together.
-
-Related Pages
-[[Overview]]
-[[Core Concepts]]
-[[Nexus]]
 [[Creator]]
-[[SI Console]]
-[[Timeline]]
 [[Tasks]]
-[[Notes]]
 [[Daily Rhythms]]
-[[Our Mission]]
-Summary
-Goals provide direction within ChronoSpark.
-
-They define the outcomes you want to achieve, help organize planning efforts, and give context to tasks, timelines, guidance, and daily execution.
-
-Tasks move the work forward.
-
-Daily Rhythms create consistency.
-
-Timeline organizes effort.
-
-SI Console provides guidance.
-
-Nexus provides awareness.
-
-Goals provide the destination.
+[[Notes]]
+[[Timeline]]
+[[Nexus]]
+[[Smart Planner]]
+[[SI Console]]
+[[Core Concepts]]
+[[Getting Started]]
+[[FAQ]]
