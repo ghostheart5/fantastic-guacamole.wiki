@@ -1,289 +1,87 @@
-Daily Rhythms
-Overview
-Daily Rhythms are ChronoSpark's system for recurring activities, routines, and behaviors.
+# Daily Rhythms
 
-While traditional productivity applications often use the term Habits, ChronoSpark uses Daily Rhythms to better represent the natural patterns that shape daily life and long-term progress.
+Daily Rhythms are ChronoSpark's public name for repeatable actions and routines. They help you make a useful commitment visible, schedule it when appropriate, and revisit it as your real life changes.
 
-Daily Rhythms help create consistency, structure, and momentum.
+They answer a practical question:
 
-They answer a simple question:
+> What is worth doing again on a regular basis?
 
-What should happen regularly?
+## Create a Daily Rhythm in Creator
 
-What Is A Daily Rhythm?
-A Daily Rhythm is a recurring activity that supports your goals, missions, health, productivity, or personal growth.
+Daily Rhythms are a Creator-owned input type. Start in [[Creator]], choose **Daily Rhythm**, give it a clear title, choose when it repeats, and save it.
 
-Examples include:
+Creator offers these repeat choices:
 
-Morning Planning
+- **One-time** — useful when an item does not need to repeat.
+- **Every day** — the default for a new Daily Rhythm.
+- **Every week** — useful for recurring reviews, planning, or other weekly commitments.
 
-Daily Exercise
+You can also add a schedule date when the item belongs on your [[Timeline]]. Timeline is the scheduling and execution projection for Creator-owned items; it is not a second place to create the same rhythm.
 
-Evening Reflection
+## Daily Rhythms, tasks, and goals
 
-Reading Before Bed
+These three things work together, but they serve different purposes.
 
-Weekly Goal Review
-Unlike tasks, which are completed once, Daily Rhythms are intended to occur repeatedly over time.
+| Type | Use it for | Example |
+| --- | --- | --- |
+| **Task** | A concrete action to complete | Schedule a dentist appointment |
+| **Daily Rhythm** | A repeatable action or routine | Take a 20-minute walk every day |
+| **Goal** | An outcome that may need many actions | Improve physical health |
 
-Why Daily Rhythms?
-Most long-term success comes from repeated actions.
+A Daily Rhythm can support a goal, but it does not have to. The important test is simple: can you describe a realistic action you are willing to repeat?
 
-Consider the following goals:
+## Start small and make it specific
 
-Improve Health
+Effective Daily Rhythms are clear, realistic, and repeatable.
 
-Launch A Business
+| Less useful | More useful |
+| --- | --- |
+| Get healthier | Walk for 10 minutes every day |
+| Be more organized | Review tomorrow's priorities each evening |
+| Read more | Read for 15 minutes before bed |
 
-Complete A Certification
+Small commitments are easier to review honestly. If a rhythm is too large, change it rather than treating a missed day as failure. The goal is a sustainable pattern, not a perfect streak.
 
-Write A Book
-These outcomes are rarely achieved through a single action.
+## From rhythm to action
 
-Instead, they are built through consistent behaviors repeated over days, weeks, and months.
+Daily Rhythms move through ChronoSpark as part of the wider planning system:
 
-Daily Rhythms exist to support those behaviors.
+```text
+Creator → Timeline → Nexus
+```
 
-Daily Rhythms vs Tasks
-Tasks are individual actions.
+- [[Creator]] holds the Daily Rhythm as a structured input.
+- [[Timeline]] helps you schedule and review the action in context.
+- [[Nexus]] uses your current inputs and state to surface situational awareness and a next-best action.
 
-Daily Rhythms are recurring actions.
+[[Smart Planner]] can use relevant planning context to help reconcile an explainable plan. [[SI Console]] can use relevant context for deeper strategic investigation and guidance. Neither surface guarantees a recommendation, schedule, or progress outcome for every Daily Rhythm; review your plan and choose the action that fits your situation.
 
-Task
-Complete Tonight's Workout
-Daily Rhythm
-Exercise Every Day
-Task
-Read Chapter 3
-Daily Rhythm
-Read For 20 Minutes Daily
-Tasks create execution.
+Trajectory and Progression may use broader system context for future direction and evidence-backed progress. Their Wiki pages are not yet available.
 
-Daily Rhythms create consistency.
+## Review and adjust
 
-Daily Rhythms vs Goals
-Goals define outcomes.
+Review a rhythm when it no longer fits your life or supports what matters:
 
-Daily Rhythms support those outcomes.
+- Is the action specific enough to do?
+- Is the recurrence realistic?
+- Does the schedule help, or create pressure without value?
+- Does this rhythm still support a goal or priority you care about?
 
-Goal
-Improve Physical Health
-Supporting Daily Rhythms
-Exercise Daily
+Adjusting or retiring an unhelpful rhythm is useful information, not a failure.
 
-Drink More Water
+## Terminology
 
-Walk After Lunch
-Goals provide direction.
+Use **Daily Rhythms** in ChronoSpark documentation and support material. Some internal or older implementation labels may say “habit” or “routine”; those are legacy technical terms and are not public product vocabulary.
 
-Daily Rhythms provide repetition.
+“Mission” may appear as strategic context elsewhere in ChronoSpark, but it is not a Daily Rhythm record type, required workflow, or dedicated Daily Rhythm screen.
 
-Daily Rhythms vs Missions
-Missions represent larger strategic objectives.
+## Related pages
 
-Daily Rhythms help support those objectives on a daily basis.
-
-Mission
-Build A Successful Business
-Supporting Daily Rhythms
-Daily Deep Work Session
-
-Review Business Metrics
-
-Morning Planning
-Small recurring actions contribute to larger outcomes over time.
-
-Daily Rhythms In ChronoSpark
-Daily Rhythms are one of the core planning objects within the platform.
-
-They work alongside:
-
-Tasks
-Goals
-Notes
-Missions
-Timeline
-Nexus
-SI Console
-Together they create a complete planning system.
-
-Mission
-    ↓
-Goal
-    ↓
-Daily Rhythm
-    ↓
-Consistency
-    ↓
-Progress
-Building Effective Daily Rhythms
-Strong Daily Rhythms are:
-
-Clear
-Realistic
-Sustainable
-Repeatable
-Good Example:
-
-Morning Planning Review
-Weak Example:
-
-Become More Organized
-Good Example:
-
-Exercise For 30 Minutes
-Weak Example:
-
-Get Healthier
-The action should be specific and repeatable.
-
-Start Small
-One of the biggest mistakes people make is trying to change everything at once.
-
-Instead of:
-
-Exercise 2 Hours Daily
-Start with:
-
-Walk For 10 Minutes Daily
-Instead of:
-
-Read Every Book I Own
-Start with:
-
-Read For 10 Minutes Daily
-Small rhythms grow into larger routines.
-
-Daily Rhythms And Momentum
-Momentum is one of the core ideas behind ChronoSpark.
-
-Momentum grows when actions occur consistently.
-
-Action
-    ↓
-Consistency
-    ↓
-Momentum
-    ↓
-Progress
-Daily Rhythms are one of the strongest tools for building and maintaining that momentum.
-
-Daily Rhythms In Nexus
-Nexus surfaces important recurring activities as part of your daily briefing.
-
-This helps answer:
-
-What should I maintain today?
-Nexus helps make recurring commitments visible alongside priorities, goals, and tasks.
-
-Daily Rhythms In SI Console
-SI Console uses Daily Rhythms as part of its Strategic Intelligence framework.
-
-Recurring behaviors help provide context for:
-
-Planning recommendations
-Progress assessments
-Strategic guidance
-Support opportunities
-Daily Rhythms help the system understand how consistency contributes to larger objectives.
-
-Daily Rhythms In Timeline
-Timeline helps place recurring activities into the broader flow of work.
-
-Examples:
-
-Morning Planning
-
-Daily Writing
-
-Weekly Review
-
-Monthly Reflection
-This helps users understand how recurring routines interact with projects, goals, and milestones.
-
-Reflection And Adjustment
-Daily Rhythms should evolve over time.
-
-Ask yourself:
-
-Is this rhythm helping me?
-Is it realistic?
-Does it support my goals?
-Should it be adjusted?
-Is there a more effective routine?
-The objective is progress, not perfection.
-
-Common Mistakes
-Starting Too Large
-Large commitments are difficult to maintain.
-
-Start smaller.
-
-Too Many Daily Rhythms
-More routines do not automatically create more progress.
-
-Focus on what matters most.
-
-Chasing Streaks
-Consistency is important.
-
-Growth is more important.
-
-Missing one day does not erase progress.
-
-Ignoring Reviews
-Regularly evaluate whether your routines still support your goals and missions.
-
-Example Daily Rhythm System
-Morning
-
-✓ Planning Review
-
-✓ Check Priorities
-
-Afternoon
-
-✓ Walk For 20 Minutes
-
-Evening
-
-✓ Read For 20 Minutes
-
-✓ Reflection Session
-Simple rhythms often produce the strongest long-term results.
-
-The Daily Rhythm Model
-Daily Rhythm
-        ↓
-Consistency
-        ↓
-Momentum
-        ↓
-Progress
-        ↓
-Growth
-Tasks create execution.
-
-Goals create direction.
-
-Daily Rhythms create sustainable progress.
-
-Related Pages
-[[Goals]]
+[[Creator]]
 [[Tasks]]
-[[Notes]]
-[[Our Mission]]
+[[Goals]]
 [[Timeline]]
 [[Nexus]]
+[[Smart Planner]]
 [[SI Console]]
 [[Core Concepts]]
-Summary
-Daily Rhythms are ChronoSpark's approach to recurring behaviors and routines.
-
-They help users create consistency, maintain momentum, and support long-term goals through repeatable daily actions.
-
-Goals define where you want to go.
-
-Tasks define what you need to do.
-
-Daily Rhythms help ensure progress happens consistently along the way.
