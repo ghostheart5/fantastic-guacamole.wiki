@@ -1,287 +1,132 @@
-Creator
-Overview
-Creator is the rapid-entry system of ChronoSpark.
+# Creator
 
-It is designed to help users move from intention to action as quickly as possible.
+Creator is ChronoSpark's intelligent intake workspace. It is where an intention becomes a usable part of your system: a task to do, a goal to pursue, a Daily Rhythm to repeat, or a note to keep.
 
-Whenever you need to capture information, define a goal, record an idea, create a task, or establish a daily rhythm, Creator is the fastest way to get it into the system.
+Its job is simple: make the first step fast and clear, so that capture does not become a barrier to action.
 
-The purpose of Creator is simple:
+## What you can create
 
-Reduce friction between thinking about something and recording it.
+Creator supports four core entry types:
 
-Creator serves as the primary entry point for structured planning throughout ChronoSpark.
+- **Tasks** — specific actions that need to be completed.
+- **Goals** — outcomes you want to work toward.
+- **Daily Rhythms** — repeatable behaviors and routines that support consistency.
+- **Notes** — ideas, context, reflection, and information worth keeping.
 
-What Is Creator?
-Creator is a dedicated workspace for creating and organizing planning objects.
+Choose the type that best fits what you know now. You can add detail as you go; you do not need a perfect plan before capturing the first item.
 
-Using Creator, users can quickly create:
+## Capture first, refine later
 
-Tasks
-Notes
-Goals
-Daily Rhythms
-Rather than forcing users through complex workflows, Creator focuses on speed, clarity, and ease of use.
+Creator follows a low-friction principle:
 
-Why Creator Exists
-Ideas often disappear when capture takes too long.
+> Capture first. Refine later.
 
-Important actions get forgotten.
+Start with the smallest useful version of the item. A task can begin as “Book dentist appointment.” A goal can begin as “Improve fitness.” A note can preserve an idea before it disappears. Creator gives that thought a place in the system without requiring you to organize everything at once.
 
-Goals remain thoughts.
+Where available, Creator can also receive a voice handoff and carry suggested scheduling or frequency context into the entry. Review the saved item before relying on any suggestion.
 
-Plans never leave your head.
+## From capture to action
 
-Creator exists to remove those barriers.
+Creator owns the inputs. [[Timeline]] is the scheduling and execution projection for those inputs, not a second place to author the same item.
 
-The faster information enters the system, the faster it can become part of planning, execution, and decision-making.
+For a new user, the core activation path is:
 
-The Capture Layer
-Within ChronoSpark, Creator serves as the capture layer.
+```text
+Creator → Timeline → Nexus
+```
 
-Creator
-    ↓
-Nexus
-    ↓
-SI Console
-    ↓
-Timeline
-    ↓
-Execution
-Information enters the system through Creator.
+After you create your first item, ChronoSpark can direct you to Timeline to review it in context. Once your Timeline is set up, [[Nexus]] becomes the place to see the current operating state and the next best action.
 
-Everything else builds from there.
+For ongoing use, the path is flexible: capture something in Creator, schedule or review it in Timeline when needed, then use Nexus to stay oriented and execute.
 
-Supported Entry Types
-Creator currently supports four primary planning objects.
+## How Creator connects to the system
 
-Tasks
-Tasks represent actionable work.
+Creator provides the structured inputs that make the rest of ChronoSpark more useful.
+
+- [[Nexus]] turns your current inputs and state into situational awareness and a next-best action.
+- [[Timeline]] helps you review, schedule, and execute Creator-owned items.
+- [[Smart Planner]] can reconcile planning context into an explainable plan.
+- [[SI Console]] uses relevant context for deeper strategic investigation and guidance; it is not required before you can create or act on an item.
+- Trajectory and Progression can use the broader system context to examine future direction and evidence-backed progress. Their Wiki pages are not yet available.
+
+Good inputs improve planning, but Creator does not promise that every entry will automatically become a recommendation, schedule, or insight. Review and choose the next action that fits your situation.
+
+## Tasks
+
+Use a task for a concrete action.
 
 Examples:
 
-Schedule Dentist Appointment
+- Schedule a dentist appointment
+- Finish the budget review
+- Call a client
+- Complete a workout
 
-Finish Budget Review
+Tasks can support a goal, but a useful task should still describe something you can actually do.
 
-Complete Workout
+## Goals
 
-Call Client
-Tasks are used when something needs to be done.
-
-Notes
-Notes capture information, context, ideas, and reflection.
-
-Examples:
-
-Project Research
-
-Meeting Notes
-
-Business Ideas
-
-Weekly Reflection
-Notes are used when something needs to be remembered.
-
-Goals
-Goals represent desired outcomes.
+Use a goal for a desired outcome that may require multiple actions or rhythms.
 
 Examples:
 
-Launch A Business
+- Launch a business
+- Improve physical health
+- Complete a certification
+- Publish a book
 
-Improve Physical Health
+Goals provide direction. Supporting tasks and Daily Rhythms turn that direction into practical work.
 
-Complete Certification
+The word “mission” may appear as strategic context elsewhere in ChronoSpark. It is not a separate Creator entry type or a dedicated Creator screen.
 
-Publish A Book
-Goals are used when something needs to be achieved.
+## Daily Rhythms
 
-Daily Rhythms
-Daily Rhythms represent recurring behaviors and routines.
-
-Examples:
-
-Morning Planning
-
-Daily Exercise
-
-Evening Reflection
-
-Read Before Bed
-Daily Rhythms are used when something should happen consistently.
-
-Fast Capture Philosophy
-Creator follows a simple principle:
-
-Capture first. Refine later.
-
-Users should never feel blocked by organization, categorization, or planning complexity.
-
-The initial objective is recording the idea before it is lost.
-
-Details can always be adjusted later.
-
-Structured Planning
-Although Creator is designed for speed, it also supports structured planning.
-
-Each entry becomes part of the larger ChronoSpark ecosystem.
+Use a Daily Rhythm for a behavior you want to repeat consistently.
 
 Examples:
 
-A Goal Can Support A Mission
-Mission
-    ↓
-Launch Business
+- Morning planning
+- Daily exercise
+- Evening reflection
+- Read before bed
 
-Goal
-    ↓
-Acquire First Customer
-A Task Can Support A Goal
-Goal
-    ↓
-Launch Website
+Daily Rhythms can support goals, but they are not merely a checklist. They represent the repeatable cadence that helps sustained work happen.
 
-Task
-    ↓
-Purchase Domain
-A Daily Rhythm Can Support A Goal
-Goal
-    ↓
-Improve Fitness
+**Terminology note:** ChronoSpark’s public name is **Daily Rhythms**. Some internal or older implementation labels may use “habit,” but public documentation should use Daily Rhythms.
 
-Daily Rhythm
-    ↓
-Exercise Daily
-Creator helps establish these building blocks.
+## Notes
 
-Creator And Nexus
-Creator focuses on input.
+Use a note when you need to preserve information without forcing it into a task, goal, or rhythm.
 
-Nexus focuses on awareness.
+Examples:
 
-Creator Answers
-How do I add something to the system?
-Nexus Answers
-What currently matters?
-A common workflow is:
+- Project research
+- Meeting notes
+- Business ideas
+- Weekly reflection
 
-Create
-    ↓
-Review
-    ↓
-Execute
-Information enters through Creator and becomes visible through Nexus.
+Notes can add useful context to later planning, but saving a note does not automatically create work or a recommendation.
 
-Creator And SI Console
-SI Console can only provide useful guidance when information exists.
+## What Creator is not
 
-Creator provides the planning context that makes guidance possible.
-
-Tasks, goals, notes, and daily rhythms created through Creator can later be used by SI Console to provide:
-
-Recommendations
-Planning support
-Strategic guidance
-Priority analysis
-Good inputs create better outputs.
-
-Creator And Timeline
-Timeline focuses on order and sequencing.
-
-Creator focuses on creation.
-
-Typical workflow:
-
-Create A Goal
-       ↓
-Create Supporting Tasks
-       ↓
-Schedule Effort In Timeline
-       ↓
-Execute
-This allows users to move naturally from capture to planning.
-
-Creator Workflow
-A typical Creator workflow might look like:
-
-Step 1
-Capture an objective.
-
-Improve Fitness
-Step 2
-Create a supporting goal.
-
-Lose 15 Pounds
-Step 3
-Create supporting tasks.
-
-Join Gym
-
-Create Workout Schedule
-
-Track Progress
-Step 4
-Create supporting daily rhythms.
-
-Exercise Daily
-
-Morning Walk
-Everything begins inside Creator.
-
-Design Principles
-Creator follows several important principles.
-
-Speed
-Creating something should take seconds.
-
-Simplicity
-The system should be easy to understand.
-
-Clarity
-Users should know exactly what they are creating.
-
-Low Friction
-Barriers between ideas and action should be minimized.
-
-Structured Growth
-Simple inputs should support more advanced planning over time.
-
-What Creator Is Not
 Creator is not:
 
-A dashboard
-A reporting system
-An analytics screen
-A guidance engine
-Those responsibilities belong to Nexus and SI Console.
+- A dashboard or reporting screen
+- An analytics surface
+- A guidance engine
+- A duplicate scheduling surface
 
-Creator exists for one purpose:
+Those responsibilities belong to connected parts of the product such as Nexus, Timeline, Smart Planner, and SI Console. Creator is the clear starting point for getting structured information into ChronoSpark.
 
-Getting information into the system quickly and correctly.
+## Related pages
 
-Related Pages
 [[Overview]]
 [[Core Concepts]]
 [[Nexus]]
+[[Smart Planner]]
 [[SI Console]]
 [[Timeline]]
 [[Goals]]
 [[Tasks]]
 [[Notes]]
 [[Daily Rhythms]]
-[[Our Mission]]
-Summary
-Creator is the primary capture and entry system of ChronoSpark.
-
-It allows users to quickly create Tasks, Notes, Goals, and Daily Rhythms while minimizing friction between intention and action.
-
-Creator captures information.
-
-Nexus provides awareness.
-
-SI Console provides guidance.
-
-Timeline organizes effort.
-
-Together they form the foundation of the ChronoSpark planning experience.
