@@ -1,6 +1,6 @@
 # Daily Rhythms
 
-Daily Rhythms are ChronoSpark's public name for repeatable actions and routines. They help you make a useful commitment visible, schedule it when appropriate, and revisit it as your real life changes.
+Daily Rhythms are Axiomara's public name for repeatable actions and routines. They help you make a useful commitment visible, schedule it when appropriate, and revisit it as your real life changes.
 
 They answer a practical question:
 
@@ -44,7 +44,7 @@ Small commitments are easier to review honestly. If a rhythm is too large, chang
 
 ## From rhythm to action
 
-Daily Rhythms move through ChronoSpark as part of the wider planning system:
+Daily Rhythms move through Axiomara as part of the wider planning system:
 
 ```text
 Creator → Timeline → Nexus
@@ -56,7 +56,7 @@ Creator → Timeline → Nexus
 
 [[Smart Planner]] can use relevant planning context to help reconcile an explainable plan. [[SI Console]] can use relevant context for deeper strategic investigation and guidance. Neither surface guarantees a recommendation, schedule, or progress outcome for every Daily Rhythm; review your plan and choose the action that fits your situation.
 
-Trajectory and Progression may use broader system context for future direction and evidence-backed progress. Their Wiki pages are not yet available.
+[[Trajectory Engine]] and [[Progression]] may use broader system context for future direction and evidence-backed progress.
 
 ## Review and adjust
 
@@ -71,9 +71,9 @@ Adjusting or retiring an unhelpful rhythm is useful information, not a failure.
 
 ## Terminology
 
-Use **Daily Rhythms** in ChronoSpark documentation and support material. Some internal or older implementation labels may say “habit” or “routine”; those are legacy technical terms and are not public product vocabulary.
+Use **Daily Rhythms** in Axiomara documentation and support material. Some internal or older implementation labels may say “habit” or “routine”; those are legacy technical terms and are not public product vocabulary.
 
-“Mission” may appear as strategic context elsewhere in ChronoSpark, but it is not a Daily Rhythm record type, required workflow, or dedicated Daily Rhythm screen.
+“Mission” may appear as strategic context elsewhere in Axiomara, but it is not a Daily Rhythm record type, required workflow, or dedicated Daily Rhythm screen.
 
 ## Related pages
 

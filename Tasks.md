@@ -6,10 +6,10 @@ Tasks are created and managed in [[Creator]]. Use [[Timeline]] when an action ne
 
 ## How tasks differ from other items
 
-- A [[Goals|goal]] is an outcome you want to reach.
+- A [[Goals]] is an outcome you want to reach.
 - A task is a specific action that can help move toward that outcome.
-- A [[Daily Rhythms|Daily Rhythm]] is a repeated practice.
-- A [[Notes|note]] holds context, ideas, or reference material.
+- A [[Daily Rhythms]] is a repeated practice.
+- A [[Notes]] holds context, ideas, or reference material.
 
 For example, “launch a website” is a goal. “Write the homepage outline” is a task.
 

@@ -1,8 +1,8 @@
 # Momentum
 
-Momentum is a system signal that helps describe whether your recent operating pattern is building, holding, or losing lift. It is not a separate ChronoSpark screen, a measure of your worth, or a guarantee about what will happen next.
+Momentum is a system signal that helps describe whether your recent operating pattern is building, holding, or losing lift. It is not a separate Axiomara screen, a measure of your worth, or a guarantee about what will happen next.
 
-ChronoSpark surfaces Momentum within **Progression** as part of the broader picture of your current operating conditions.
+Axiomara surfaces Momentum within **Progression** as part of the broader picture of your current operating conditions.
 
 ## What Momentum means
 
@@ -38,7 +38,7 @@ Momentum can be shown with a score and a trend label:
 | **Declining** | Recent completion patterns are weakening | It is a cue to review conditions, not a verdict. |
 | **Recovery** | A prompt to consider pressure, fatigue, and load | It is not medical advice. |
 
-When there is not enough prior history for a meaningful comparison, ChronoSpark treats direction as a baseline rather than claiming a trend.
+When there is not enough prior history for a meaningful comparison, Axiomara treats direction as a baseline rather than claiming a trend.
 
 ## Build sustainable momentum
 
@@ -52,7 +52,7 @@ Momentum is not about forcing intensity or protecting an unbroken streak. A sust
 
 A missed item is information. You can reschedule, simplify, refine, or retire it without treating the whole system as a failure.
 
-## Momentum and other ChronoSpark concepts
+## Momentum and other Axiomara concepts
 
 ### Momentum and Progression
 

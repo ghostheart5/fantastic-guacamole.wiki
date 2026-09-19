@@ -1,20 +1,26 @@
 # Release Notes
 
-ChronoSpark has not yet published verified public production release notes.
+Axiomara is in controlled testing. Release notes focus on behavior that testers can observe and verify.
 
-This page will document customer-facing releases only after the exact release candidate has completed the required release verification and is available through an approved public distribution channel.
+## Current testing focus
 
-## Future release entries
+- Axiomara identity and the Human Decision OS model across product documentation.
+- Context-grounded Smart Planner conversations with follow-up continuity.
+- SI Console entity filters, scenarios, query controls, and Advanced analysis.
+- Alignment of Energy, Clarity, and Momentum across Nexus and Trajectory.
+- Explainable Progression evidence, levels, experience, and leverage actions.
+- Accessibility, account control, privacy, billing safety, and no-ad behavior.
 
-Each published entry will identify:
+## How to report a useful issue
 
-- The release date and public version or build identifier.
-- User-visible additions and improvements.
-- Material fixes, known limitations, or compatibility notes.
-- The relevant distribution or availability status.
+Include:
 
-Release notes will describe verified shipped behavior only. Planned work, test-only behavior, and unverified candidates will not be presented as released features.
+1. the screen and control you used;
+2. the question or data you entered, with private details removed;
+3. the response or behavior you observed;
+4. what you expected instead; and
+5. whether retrying or changing context affected the result.
 
-## Support
+Do not include passwords, authentication codes, payment details, or information you are not authorized to share.
 
-For help with ChronoSpark, visit [Support](https://ghostheart5.github.io/fantastic-guacamole/support/).
+See [[Support Page]] and [[Troubleshooting]].

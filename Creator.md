@@ -1,6 +1,6 @@
 # Creator
 
-Creator is ChronoSpark's intelligent intake workspace. It is where an intention becomes a usable part of your system: a task to do, a goal to pursue, a Daily Rhythm to repeat, or a note to keep.
+Creator is Axiomara's intelligent intake workspace. It is where an intention becomes a usable part of your system: a task to do, a goal to pursue, a Daily Rhythm to repeat, or a note to keep.
 
 Its job is simple: make the first step fast and clear, so that capture does not become a barrier to action.
 
@@ -35,19 +35,19 @@ For a new user, the core activation path is:
 Creator → Timeline → Nexus
 ```
 
-After you create your first item, ChronoSpark can direct you to Timeline to review it in context. Once your Timeline is set up, [[Nexus]] becomes the place to see the current operating state and the next best action.
+After you create your first item, Axiomara can direct you to Timeline to review it in context. Once your Timeline is set up, [[Nexus]] becomes the place to see the current operating state and the next best action.
 
 For ongoing use, the path is flexible: capture something in Creator, schedule or review it in Timeline when needed, then use Nexus to stay oriented and execute.
 
 ## How Creator connects to the system
 
-Creator provides the structured inputs that make the rest of ChronoSpark more useful.
+Creator provides the structured inputs that make the rest of Axiomara more useful.
 
 - [[Nexus]] turns your current inputs and state into situational awareness and a next-best action.
 - [[Timeline]] helps you review, schedule, and execute Creator-owned items.
 - [[Smart Planner]] can reconcile planning context into an explainable plan.
 - [[SI Console]] uses relevant context for deeper strategic investigation and guidance; it is not required before you can create or act on an item.
-- Trajectory and Progression can use the broader system context to examine future direction and evidence-backed progress. Their Wiki pages are not yet available.
+- [[Trajectory Engine]] and [[Progression]] use the broader system context to examine future direction and evidence-backed progress.
 
 Good inputs improve planning, but Creator does not promise that every entry will automatically become a recommendation, schedule, or insight. Review and choose the next action that fits your situation.
 
@@ -77,7 +77,7 @@ Examples:
 
 Goals provide direction. Supporting tasks and Daily Rhythms turn that direction into practical work.
 
-The word “mission” may appear as strategic context elsewhere in ChronoSpark. It is not a separate Creator entry type or a dedicated Creator screen.
+The word “mission” may appear as strategic context elsewhere in Axiomara. It is not a separate Creator entry type or a dedicated Creator screen.
 
 ## Daily Rhythms
 
@@ -92,7 +92,7 @@ Examples:
 
 Daily Rhythms can support goals, but they are not merely a checklist. They represent the repeatable cadence that helps sustained work happen.
 
-**Terminology note:** ChronoSpark’s public name is **Daily Rhythms**. Some internal or older implementation labels may use “habit,” but public documentation should use Daily Rhythms.
+**Terminology note:** Axiomara’s public name is **Daily Rhythms**. Some internal or older implementation labels may use “habit,” but public documentation should use Daily Rhythms.
 
 ## Notes
 
@@ -116,7 +116,7 @@ Creator is not:
 - A guidance engine
 - A duplicate scheduling surface
 
-Those responsibilities belong to connected parts of the product such as Nexus, Timeline, Smart Planner, and SI Console. Creator is the clear starting point for getting structured information into ChronoSpark.
+Those responsibilities belong to connected parts of the product such as Nexus, Timeline, Smart Planner, and SI Console. Creator is the clear starting point for getting structured information into Axiomara.
 
 ## Related pages
 

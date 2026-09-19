@@ -51,9 +51,9 @@ Notes can support deliberate reflection. A short reflection can record:
 
 Review Notes when they are useful to a current decision or plan. A review may lead to no action, a new Task, a Goal adjustment, or a change to a Daily Rhythm. The choice remains yours.
 
-## Notes across ChronoSpark
+## Notes across Axiomara
 
-Notes are part of the context available across ChronoSpark. [[Nexus]] can show the state of connected inputs, while [[Smart Planner]] and [[SI Console]] can help you work with relevant available information. Treat their output as guidance to evaluate, not as an automatic conclusion drawn from every Note.
+Notes are part of the context available across Axiomara. [[Nexus]] can show the state of connected inputs, while [[Smart Planner]] and [[SI Console]] can help you work with relevant available information. Treat their output as guidance to evaluate, not as an automatic conclusion drawn from every Note.
 
 ## A simple Note structure
 

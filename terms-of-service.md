@@ -1,6 +1,6 @@
 # Terms of Service
 
-ChronoSpark's authoritative public Terms of Service are published at:
+Axiomara's authoritative public Terms of Service are published at:
 
 [https://ghostheart5.github.io/fantastic-guacamole/terms/](https://ghostheart5.github.io/fantastic-guacamole/terms/)
 

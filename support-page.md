@@ -1,16 +1,16 @@
-# ChronoSpark Support
+# Axiomara Support
 
-ChronoSpark's authoritative public Support page is published at:
+Axiomara's authoritative public Support page is published at:
 
 [https://ghostheart5.github.io/fantastic-guacamole/support/](https://ghostheart5.github.io/fantastic-guacamole/support/)
 
 This Wiki page is a directory reference only. It does not replace the published Support page.
 
-For account, purchase, privacy, tester, or technical support, use the developer contact shown on the ChronoSpark Google Play listing.
+For account, purchase, privacy, tester, or technical support, contact **ghostheart131517@gmail.com**.
 
 ## Include in a technical request
 
-- Your ChronoSpark version, device model, and Android version.
+- Your Axiomara version, device model, and Android version.
 - The feature and screen where the issue occurred.
 - Short reproduction steps and a screenshot when appropriate.
 - The sign-in provider used, if relevant.

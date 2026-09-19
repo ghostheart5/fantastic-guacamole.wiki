@@ -5,12 +5,12 @@ Use these safe checks before contacting support. Do not send passwords, verifica
 ## Notifications or reminders are not arriving
 
 1. Confirm that the relevant reminder is enabled in [[Settings]].
-2. Confirm that notifications are allowed for ChronoSpark in your device app settings.
+2. Confirm that notifications are allowed for Axiomara in your device app settings.
 3. Review device battery-management settings, which can delay notifications on some devices.
 
 ## Voice features are unavailable
 
-1. Confirm that microphone access is allowed for ChronoSpark in device app settings.
+1. Confirm that microphone access is allowed for Axiomara in device app settings.
 2. Return to Settings and try the voice feature again.
 
 Microphone access is used when you choose a microphone or voice-playback control. Do not grant unrelated permissions to resolve a voice issue.
@@ -37,7 +37,7 @@ Use the in-app account controls when available, or follow [Delete an account](ht
 
 ## Contact support
 
-For account, purchase, privacy, tester, or technical support, use [ChronoSpark Support](https://ghostheart5.github.io/fantastic-guacamole/support/). Include your app version, Android and device model, affected feature or screen, reproduction steps, and a screenshot when appropriate.
+For account, purchase, privacy, tester, or technical support, use [Axiomara Support](https://ghostheart5.github.io/fantastic-guacamole/support/). Include your app version, Android and device model, affected feature or screen, reproduction steps, and a screenshot when appropriate.
 
 ## Related pages
 

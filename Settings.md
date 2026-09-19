@@ -1,48 +1,41 @@
-# Settings
+# Settings and Control Layer
 
-Settings is where you manage ChronoSpark preferences, reminders, device permissions, account access, and support or legal links.
+Settings is Axiomara's control layer for account, appearance, language, notifications, intelligence, privacy, accessibility, and support.
 
-It is a control surface, not a second place to plan or create work. Use [[Creator]] to create and manage tasks, goals, Daily Rhythms, and notes; use [[Timeline]] to plan and review scheduled action; use [[Smart Planner]] for guidance.
+## Intelligence controls
 
-## Preferences
+Before using an external intelligence action, review:
 
-Settings can include controls for:
+- which provider or service is involved;
+- what user-approved context will be sent;
+- whether the action has a credit cost;
+- whether conversation memory is active; and
+- how to begin a fresh decision thread.
 
-- Language selection, including English and Spanish.
-- Dark mode.
-- Audio effects and an optional audio profile.
-- Haptic feedback.
+Changing a preference should affect later requests. It should not rewrite existing records or old responses.
 
-Language selection does not by itself mean every part of the product is fully translated.
+## Notification controls
 
-## Reminders and permissions
+Use notification settings to choose which reminders are useful and when they may appear. A reminder is a prompt, not a completion event or a judgment.
 
-You can manage Reflection, goal, Daily Rhythms, and daily-planning reminders. Notification access is required before device reminders can be delivered.
+## Privacy and account
 
-Voice-enabled features may request microphone access when you choose to use them. If notification or microphone access has been denied, Settings can guide you back to your device's app settings to review that choice.
+Settings should provide clear paths to:
 
-Device behavior, account state, and release configuration can affect which controls are available.
+- review the privacy policy and terms;
+- find support and security reporting;
+- sign out;
+- manage or remove account data; and
+- understand which features depend on local or remote services.
 
-## Account
+## Billing and credits
 
-Settings provides routes to Profile and identity preferences, billing or plan information, credit history, and sign out.
+When paid intelligence is available, the product should show the plan or credit requirement before confirmation. Subscription access and consumable intelligence credits are separate concepts. Running out of credits should block only the credit-priced action, explain the available options, and preserve the user's records and core planning access.
 
-When account deletion is configured for the current build, Settings also provides a protected deletion flow for the account and synced data. For the public deletion route, see [Delete an account](https://ghostheart5.github.io/fantastic-guacamole/delete-account/).
+## Accessibility and language
 
-## Support and legal information
+Axiomara is designed for English and Spanish use, readable scaling, screen-reader labels, keyboard or switch navigation where supported, and reduced-motion preferences. Report any control that cannot be reached, understood, or dismissed.
 
-Settings provides access to the current [Privacy Policy](https://ghostheart5.github.io/fantastic-guacamole/privacy/), [Terms of Service](https://ghostheart5.github.io/fantastic-guacamole/terms/), and [Support](https://ghostheart5.github.io/fantastic-guacamole/support/).
+## No ads
 
-## If a reminder is not arriving
-
-1. Confirm that notifications are allowed for ChronoSpark in your device settings.
-2. Confirm that the relevant reminder is enabled in Settings.
-3. Review device battery-management settings, which can delay notifications on some devices.
-
-## Related pages
-
-- [[Profile]]
-- [[Notifications & Reminders]]
-- [[Smart Planner]]
-- [[Creator]]
-- [[Timeline]]
+There is no advertising preference because Axiomara does not display ads and never requires an ad view.

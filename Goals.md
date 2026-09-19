@@ -54,7 +54,7 @@ Use [[Timeline]] when a supporting action benefits from a place in time. Timelin
 
 Avoid turning every goal into a crowded schedule. Schedule the actions that need timing, then review and adjust as reality changes.
 
-## Use goals across ChronoSpark
+## Use goals across Axiomara
 
 - [[Nexus]] can use the goals and other inputs in your system as context for your current operating state and next-best action.
 - [[Smart Planner]] can provide explainable planning assistance when you want help reconciling available inputs into a feasible plan.
@@ -92,11 +92,11 @@ Changing or retiring a goal can be the right decision. It is not a failure to up
 Goals are not:
 
 - A required parent for every task or Daily Rhythm
-- A promise that ChronoSpark will automatically measure progress
+- A promise that Axiomara will automatically measure progress
 - A rigid lifecycle or mandatory hierarchy
 - A substitute for choosing a realistic next action
 
-“Mission” may appear as strategic context elsewhere in ChronoSpark, but it is not a required Goal parent, Creator record type, or dedicated Goal screen.
+“Mission” may appear as strategic context elsewhere in Axiomara, but it is not a required Goal parent, Creator record type, or dedicated Goal screen.
 
 ## Related pages
 

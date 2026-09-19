@@ -1,57 +1,56 @@
 # SI Console
 
-SI Console is ChronoSpark's explainable recommendation and decision-support surface. It helps you review the planning signals available to the product, understand why a possible next move may matter, and decide what you want to do.
+SI Console is Axiomara's deeper decision and investigation workspace. Smart Planner focuses on making a workable plan; SI Console examines the structure of a situation: evidence, intent, competing objectives, uncertainty, risk, and possible outcomes.
 
-SI Console provides guidance. You make the decision and choose whether to act.
+## When to use it
 
-## What you can ask
+Use SI Console when the question is larger than “what should I do next?”
 
-Use SI Console to explore questions such as:
+- Which commitment is creating the most pressure, and why?
+- What is blocking progress toward this goal?
+- Which scenario protects both the deadline and my available Energy?
+- What changed in my Trajectory after I delayed this task?
+- Which assumption should I verify before making this decision?
 
-- What planning signal deserves a closer look?
-- Which priorities are competing for attention?
-- What could be a useful next move for a goal, milestone, or scheduled action?
-- What planning pressure, momentum, or risk signal should I review?
+## Query controls are part of the question
 
-The usefulness of a response depends on the planning information available to the current account and request.
+The Console's mode, entity filters, scenario selection, and time horizon define the analysis. Selecting **Tasks** should ground the response in relevant tasks. Selecting a goal should change the decision frame. Changing a scenario should compare the chosen scenario rather than repeat a default answer.
 
-## How a response is presented
+When a control does not affect the available evidence, SI Console should say so. It should never pretend a filter worked while silently ignoring it.
 
-When available, SI Console can present:
+## Response anatomy
 
-- A summary of relevant planning context or evidence.
-- Why that context may matter.
-- A possible recommended move.
-- A confidence signal or limitation for the response.
+A strong SI response separates:
 
-Treat signals, scores, and confidence as planning aids. They are not predictions, guarantees, or professional advice.
+1. **Intent** — the decision the user is actually trying to make.
+2. **Evidence** — the records, history, and signals available for this query.
+3. **Interpretation** — what the evidence may mean and where it conflicts.
+4. **Options** — meaningful alternatives with trade-offs.
+5. **Recommendation** — the best-supported next move, if one exists.
+6. **Uncertainty** — missing, stale, or inferred information.
+7. **Control** — the action remains with the user.
 
-## A practical review flow
+## Advanced analysis
 
-1. Ask a focused question about one decision, pressure, risk, or next move.
-2. Review the context and explanation, not only the recommendation.
-3. Decide whether the suggestion fits your circumstances.
-4. Create or update work in [[Creator]], then plan or review scheduled action in [[Timeline]] if you choose to proceed.
+Advanced mode should increase analytical depth, not simply make the answer longer. It may compare alternatives, identify dependencies, test assumptions, or connect Timeline, Trajectory, Progression, and operating signals. The response must remain readable and traceable to evidence.
 
-## How SI Console differs from other surfaces
+## Memory and continuity
 
-- [[Nexus]] helps orient you to the day.
-- [[Smart Planner]] provides guidance assistance.
-- SI Console explains planning signals and supports a decision.
-- [[Creator]] is where you create and manage tasks, goals, Daily Rhythms, and notes.
-- [[Timeline]] is where scheduled action is planned and reviewed.
+Conversation memory exists to preserve the current decision thread. It should remember relevant prior questions and corrections without treating unrelated old conversations as current truth. The user should be able to begin a fresh analysis when the context changes.
 
-SI Console and Smart Planner are distinct product surfaces. Use the one that fits the question you are working through.
+## Honest failure
 
-## Important boundaries
+“I cannot answer yet” is useful only when followed by a precise reason and next step. SI Console should name the unavailable source, missing entity, or ambiguous intent and ask for the smallest fact needed to continue.
 
-SI Console does not automatically make decisions, create commitments, or guarantee an outcome. Its suggestions may be incomplete, unavailable, or unsuitable for your situation. Do not use it as medical, legal, financial, emergency, or other professional advice.
+## Safety boundary
+
+SI Console is decision support, not autonomous authority. It does not silently modify records or guarantee outcomes. It is not a substitute for medical, legal, financial, emergency, or other qualified professional help.
 
 ## Related pages
 
-- [[Nexus]]
 - [[Smart Planner]]
+- [[Nexus]]
+- [[Trajectory Engine]]
+- [[Progression]]
 - [[Creator]]
 - [[Timeline]]
-- [[Goals]]
-- [[Notes]]

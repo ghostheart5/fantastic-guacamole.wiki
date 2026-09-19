@@ -1,6 +1,6 @@
 # Privacy Policy
 
-ChronoSpark's authoritative public Privacy Policy is published at:
+Axiomara's authoritative public Privacy Policy is published at:
 
 [https://ghostheart5.github.io/fantastic-guacamole/privacy/](https://ghostheart5.github.io/fantastic-guacamole/privacy/)
 

@@ -1,97 +1,62 @@
 # Getting Started
 
-Welcome to ChronoSpark. You do not need a perfect plan to begin. Start with one real item that matters to you, then let the system help you place it in context.
+Axiomara becomes useful when it contains one honest piece of your life. You do not need to build a perfect system before it can help.
 
-ChronoSpark supports planning and action; it does not replace your judgment. You decide what matters, what is realistic, and what to do next.
+## Build the first operating loop
 
-## Your first 10 minutes
+### 1. Capture one real record
 
-The first-time path is:
+Open [[Creator]] and create the smallest useful record:
 
-```text
-Creator → Timeline → Nexus
-```
+- a **Task** for something you can complete;
+- a **Goal** for an outcome that needs direction;
+- a **Daily Rhythm** for something worth repeating; or
+- a **Note** for context that should be remembered.
 
-### 1. Create one real item in Creator
+Example: create the task **Buy groceries**, include the items you need, and add any time constraint you already know.
 
-Open [[Creator]] and choose the smallest useful thing you want to capture today. You can create:
+### 2. Put action in time
 
-- A **Task** for one concrete action, such as “Schedule a dentist appointment.”
-- A **Goal** for a broader outcome, such as “Improve physical health.”
-- A **Daily Rhythm** for a repeatable action, such as “Walk for 10 minutes every day.”
-- A **Note** for an idea, context, or reflection worth keeping.
+Open [[Timeline]]. Add a date or time only when it helps you act. The record remains owned by Creator; Timeline shows its place in the day and its relationship to other commitments.
 
-One item is enough. Do not create filler tasks or a complete system just to get started.
+### 3. Orient in Nexus
 
-### 2. Review it in Timeline
+Open [[Nexus]] and review Energy, Clarity, Momentum, current pressure, and the recommended next useful action. Treat the signals as context. You still choose what fits your actual circumstances.
 
-After you save your first item, open [[Timeline]] to review it as scheduled action. Choose a date only when putting the item in time will help you act on it.
+### 4. Ask a grounded question
 
-Timeline helps you plan, review, and execute scheduled action. It is not a second place to create the same task, goal, Daily Rhythm, or note.
+Open [[Smart Planner]], ask a specific question, and attach the relevant record:
 
-### 3. Use Nexus to choose the next useful action
+> What time should I go to the store? Use my grocery task and today's schedule.
 
-Open [[Nexus]] to see your current operating state and a next-best action. Start with the action that is meaningful and realistic now.
+Read the evidence and assumptions, not only the recommended time. Ask a follow-up if a real-world condition changes.
 
-Nexus provides context for a decision. It does not override your priorities or circumstances.
+### 5. Investigate when the decision is deeper
 
-## Choose the right first item
+Use [[SI Console]] when you need to compare trade-offs, examine a risk, test a scenario, or understand why progress is blocked.
 
-| If you want to… | Start with… | Example |
-| --- | --- | --- |
-| Finish one action | **Task** | Send the project proposal |
-| Work toward a broader outcome | **Goal** | Complete a certification |
-| Build a repeatable pattern | **Daily Rhythm** | Review tomorrow's priorities each evening |
-| Save information for later | **Note** | Questions for the next meeting |
-
-Keep the first version simple. You can add details, related items, and schedules later when they help.
-
-## What comes after setup?
-
-After the first item and Timeline review, use the parts of ChronoSpark that help with your actual situation:
-
-- Use [[Creator]] whenever something new needs a home in the system.
-- Use [[Timeline]] when work benefits from a place in time.
-- Use [[Nexus]] to reconnect with your current state and next useful action.
-- Use [[Smart Planner]] when you want explainable planning assistance or help reconciling a plan.
-- Use [[SI Console]] when you need a deeper strategic investigation or executable guidance.
-
-Smart Planner and SI Console are optional. Review any guidance before acting; no recommendation replaces your judgment.
-
-## Advanced surfaces
-
-ChronoSpark also includes two advanced surfaces:
-
-- **Trajectory Engine** examines explicit future scenarios, assumptions, and corrections.
-- **Progression** focuses on evidence-backed advancement and leverage actions.
-
-You do not need either surface to complete initial setup. Their Wiki pages are not available yet.
-
-## Keep the workflow flexible
-
-ChronoSpark is not a rigid daily routine. On some days, you may capture one task and act on it. On others, you may need to revise a schedule, reflect on a note, or use planning assistance.
-
-A useful ongoing loop is:
+## A healthy daily loop
 
 ```text
-Notice → choose → act → capture → review → adjust
+Nexus → choose → act → record what changed → reflect → adjust
 ```
 
-If an item no longer fits, reschedule, refine, or retire it. A missed item is information about your plan—not proof that you have failed.
+You might use every surface during a complex week or only Creator, Timeline, and Nexus on a simple day.
 
-For a fuller example, see [[Daily Workflow]].
+## Make the system tell the truth
 
-## Learn more
+- Keep dates and statuses current.
+- Write tasks as actions, not vague aspirations.
+- Keep goals broad enough to matter and specific enough to recognize progress.
+- Use notes for context rather than manufacturing extra tasks.
+- Reduce or reschedule a Daily Rhythm when it no longer fits.
+- Correct Planner or SI when an assumption is wrong.
 
-[[Core Concepts]]
-[[FAQ]]
-[[Daily Workflow]]
-[[Creator]]
-[[Timeline]]
-[[Nexus]]
-[[Smart Planner]]
-[[SI Console]]
-[[Tasks]]
-[[Goals]]
-[[Daily Rhythms]]
-[[Notes]]
+## Continue
+
+- [[Daily Workflow]]
+- [[Core Concepts]]
+- [[Smart Planner]]
+- [[SI Console]]
+- [[Trajectory Engine]]
+- [[Progression]]

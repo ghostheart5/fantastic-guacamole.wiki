@@ -1,6 +1,6 @@
 # Nexus
 
-Nexus is ChronoSpark's home surface for understanding your **current operating state** and choosing a **next-best action**. It brings relevant planning context together so you can make a decision without treating every signal as equally urgent.
+Nexus is Axiomara's home surface for understanding your **current operating state** and choosing a **next-best action**. It brings relevant planning context together so you can make a decision without treating every signal as equally urgent.
 
 Nexus supports your judgment. It does not make decisions for you or replace what you know about your life and responsibilities.
 
@@ -16,7 +16,7 @@ After setup, use Nexus whenever you want to reconnect with what is current, what
 
 ## What Nexus helps you understand
 
-Nexus can bring together current signals from across ChronoSpark, including:
+Nexus can bring together current signals from across Axiomara, including:
 
 - A current operating decision and next-best action.
 - Relevant warnings, risks, or conditions that may need attention.
@@ -55,8 +55,8 @@ Nexus is a decision hub, not a duplicate authoring or scheduling surface.
 | [[Timeline]] | Provides scheduled and operational context. Timeline remains the place to plan, review, and execute scheduled action. |
 | [[Smart Planner]] | Provides explainable planning assistance and plan reconciliation when you want a feasible plan. |
 | [[SI Console]] | Supports deeper strategic investigation and executable guidance when the question needs more context. |
-| Trajectory Engine | Provides explicit future scenarios, assumptions, and corrections. Its Wiki page is not available yet. |
-| Progression | Provides evidence-backed advancement and leverage context. Its Wiki page is not available yet. |
+| [[Trajectory Engine]] | Provides explicit future scenarios, assumptions, and corrections. |
+| [[Progression]] | Provides evidence-backed advancement and leverage context. |
 
 ## Nexus and Momentum
 

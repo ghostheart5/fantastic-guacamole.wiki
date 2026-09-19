@@ -1,31 +1,28 @@
-# Roadmap
+# Axiomara Roadmap
 
-ChronoSpark's product direction is to help people understand the day, decide the next move, and maintain momentum.
+The roadmap follows one product test: **does this make a real decision more informed, explainable, and controllable?**
 
-This roadmap describes areas of exploration and improvement, not delivery promises. It does not provide release dates, guarantee an order of work, or confirm that a listed area will ship.
+## Now — connected intelligence
 
-## Direction
+- Strengthen Planner context grounding and follow-up continuity.
+- Make SI entity filters, scenarios, horizons, and Advanced mode visibly affect analysis.
+- Keep Energy, Clarity, and Momentum consistent across Nexus and Trajectory.
+- Improve failure responses so missing evidence produces a precise recovery step.
+- Continue accessibility, resilience, privacy, and release validation.
 
-### Daily clarity
+## Next — deeper decision modeling
 
-Make it easier to move from Nexus into one clear, useful next action.
+- Richer comparisons between competing goals and schedule constraints.
+- User-visible provenance for the records behind a recommendation.
+- Better scenario branching and side-by-side trade-off review.
+- Clearer progression checkpoints and leverage explanations.
+- Stronger user controls for conversational memory and attached context.
 
-### Intentional planning
+## Horizon — adaptive personal operations
 
-Refine the distinct roles of Smart Planner, Creator, and Timeline: guidance, creation and management, then planning and review of scheduled action.
+- Long-range planning across changing capacity and priorities.
+- Cross-surface decision threads that remain inspectable.
+- Simulations that distinguish forecast, assumption, and user commitment.
+- Personalized guidance that learns from explicit feedback without hiding why it changed.
 
-### Explainable guidance
-
-Improve SI Console, Trajectory Engine, and Progression as user-evaluated guidance surfaces. ChronoSpark can offer context and options; it does not make decisions for the user.
-
-### Trust and accessibility
-
-Improve reliability, privacy controls, accessibility, and English/Spanish coverage as the product is prepared for verified releases.
-
-## How to read this page
-
-This page does not announce released features, test-only behavior, internal experiments, store availability, or unverified release candidates. Customer-facing release details will appear in [[Release Notes]] only after a verified release is available.
-
-## Feedback
-
-For product feedback or support, visit [Support](https://ghostheart5.github.io/fantastic-guacamole/support/).
+Roadmap items describe direction, not a guaranteed delivery date. Safety, evidence quality, and user control remain release gates.

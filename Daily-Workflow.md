@@ -1,12 +1,12 @@
 # Daily Workflow
 
-ChronoSpark is designed to support a flexible operating loop: notice what matters, choose a useful next action, capture new information when it appears, and adjust as reality changes.
+Axiomara is designed to support a flexible operating loop: notice what matters, choose a useful next action, capture new information when it appears, and adjust as reality changes.
 
 It is not a rigid morning routine or a requirement to visit every feature every day.
 
 ## First-time setup
 
-For a new user, ChronoSpark guides the core setup path as:
+For a new user, Axiomara guides the core setup path as:
 
 ```text
 Creator → Timeline → Nexus
@@ -54,7 +54,7 @@ Start with the smallest useful version of the item and refine it later if needed
 
 ## Review and adjust
 
-Use Timeline to review scheduled action and use a [[Notes|note]] or Reflection when you want to preserve context, observations, or a lesson from the day.
+Use Timeline to review scheduled action and use a [[Notes]] or Reflection when you want to preserve context, observations, or a lesson from the day.
 
 Adjustment is part of the workflow. Reschedule, refine, or retire work that no longer fits. A missed item is useful information—not proof that the whole plan failed.
 

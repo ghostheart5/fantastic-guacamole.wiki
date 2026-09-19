@@ -1,29 +1,29 @@
 Account Deletion
 Last Updated: July 8, 2026
 
-This page explains how to request deletion of your ChronoSpark account and associated account data.
+This page explains how to request deletion of your Axiomara account and associated account data.
 
 Overview
-ChronoSpark allows users to request permanent deletion of their account and associated cloud-linked data.
+Axiomara allows users to request permanent deletion of their account and associated cloud-linked data.
 
 If you wish to permanently delete your account, please follow the instructions below.
 
 How To Request Account Deletion
 To request account deletion:
 
-Send an email to support@chronospark.app
+Send an email to ghostheart131517@gmail.com
 Use a subject line such as:
 Account Deletion Request
-Include the email address associated with your ChronoSpark account.
+Include the email address associated with your Axiomara account.
 This information is required to verify account ownership before any deletion request can be processed.
 
 Verification
-For security purposes, ChronoSpark may require verification that you are the owner of the account before deletion is performed.
+For security purposes, Axiomara may require verification that you are the owner of the account before deletion is performed.
 
 Verification helps prevent unauthorized deletion requests.
 
 What Will Be Deleted
-When a verified deletion request is approved, ChronoSpark will delete:
+When a verified deletion request is approved, Axiomara will delete:
 
 Account profile information
 Authentication-related account records
@@ -71,7 +71,7 @@ Deleted accounts may not be recoverable.
 Once account data has been removed, restoration may not be possible.
 
 App Removal Is Not Account Deletion
-Deleting or uninstalling the ChronoSpark application does not automatically remove your account.
+Deleting or uninstalling the Axiomara application does not automatically remove your account.
 
 A deletion request must be submitted separately.
 
@@ -80,19 +80,19 @@ If applicable, users should manage or cancel subscriptions through the appropria
 
 Examples include:
 
-Google Play
+your app marketplace
 Apple App Store
 Subscription management is controlled by the platform provider.
 
 Contact
 For account deletion requests or questions regarding data removal:
 
-Email: support@chronospark.app
+Email: ghostheart131517@gmail.com
 
 Summary
-If you would like your ChronoSpark account deleted:
+If you would like your Axiomara account deleted:
 
-Email support@chronospark.app
+Email ghostheart131517@gmail.com
 Use the subject "Account Deletion Request"
 Include the email address associated with your account
 Complete any requested verification steps

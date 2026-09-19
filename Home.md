@@ -1,118 +1,74 @@
-# ChronoSpark Documentation
+# Axiomara — The Human Decision OS
 
-Welcome to the ChronoSpark documentation.
+Axiomara connects the moving parts of real life into one decision system. It helps you capture what matters, understand the state you are in, build a realistic plan, test possible futures, and learn from what actually happened.
 
-ChronoSpark is a personal operating system for planning, reflection, decision support, and execution. Its mission-control-inspired experience helps people capture what matters, organize effort, understand their current situation, make informed decisions, and maintain meaningful progress.
+It is designed around a simple principle: **intelligence should make your choices clearer without taking control away from you.**
 
-## Start Here
+## Nine connected systems
 
-New to ChronoSpark? Begin with:
-
-- [[Overview]]
-- [[Getting Started]]
-- [[Core Concepts]]
-- [[Our Mission]]
-
-These pages introduce the product, its operating model, and the principles that guide it.
-
-## First-Use Journey
-
-ChronoSpark's initial activation flow is:
-
-1. **[[Creator]]** — capture the first task, goal, note, or Daily Rhythm.
-2. **[[Timeline]]** — place the first action into an executable time context.
-3. **[[Nexus]]** — enter the operating view for current state and next-best action.
-
-**Creator → Timeline → Nexus**
-
-After activation, ChronoSpark's planning, intelligence, trajectory, and progression surfaces are available as needed. They are connected capabilities, not a mandatory linear sequence.
-
-## Core Features
-
-ChronoSpark currently has seven core features:
-
-| Feature | Purpose |
+| System | What it contributes |
 | --- | --- |
-| **[[Nexus]]** | Understand the current operating state, priorities, commitments, and next-best action. |
-| **[[Smart Planner]]** | Build explainable plans and reconcile goals, tasks, schedules, constraints, and priorities. |
-| **[[Creator]]** | Rapidly capture structured tasks, goals, notes, and Daily Rhythms. |
-| **[[SI Console]]** | Investigate complex situations and turn evidence, context, and explanations into executable guidance. |
-| **[[Timeline]]** | Organize operational history, schedules, sequencing, and execution across time. |
-| **Trajectory Engine** | Explore future scenarios, assumptions, risks, and corrective actions. |
-| **Progression** | Track evidence-backed advancement and identify actions that create meaningful leverage. |
+| **[[Nexus]]** | A live operating view of your priorities, commitments, Energy, Clarity, Momentum, and next useful action. |
+| **[[Creator]]** | Fast structured capture for tasks, goals, Daily Rhythms, and notes. |
+| **[[Timeline]]** | Time-aware planning, sequencing, and a record of what changed. |
+| **[[Smart Planner]]** | Conversational planning that uses selected context and explains the proposed plan. |
+| **[[SI Console]]** | Deeper investigation of trade-offs, risks, scenarios, and decisions. |
+| **[[Trajectory Engine]]** | Forward-looking scenarios with explicit assumptions and corrective options. |
+| **[[Progression]]** | Evidence-backed levels, experience, streaks, and leverage actions. |
+| **Signal Center** | Energy, Clarity, Momentum, pressure, and readiness interpreted together. |
+| **Control Layer** | Consent, account, privacy, billing, and AI controls that keep the user in charge. |
 
-Dedicated Wiki pages for Trajectory Engine and Progression will be linked here after those pages are created and audited.
+## The operating loop
 
-## Supporting Surfaces
+```text
+Capture → Connect → Decide → Execute → Reflect
+    ↑                                      ↓
+    └──────────── learn and adjust ────────┘
+```
 
-- **Profile** — identity, account context, and personal information.
-- **[[Settings]]** — preferences, permissions, notifications, privacy controls, and application configuration.
+The loop is not a rigid routine. Axiomara may help with one urgent decision today and a longer trajectory review tomorrow. Your records remain useful across both.
 
-Profile and Settings support the product experience but are not separate core intelligence features.
+## A real question, answered with real context
 
-## Core Planning Records
+Suppose you ask Smart Planner:
 
-ChronoSpark connects four primary record types:
+> What time should I go to the store? Use my grocery task and today's schedule.
 
-- **[[Tasks]]** — concrete actions that move work forward.
-- **[[Goals]]** — desired outcomes and longer-term direction.
-- **[[Notes]]** — ideas, knowledge, planning context, and reflection.
-- **[[Daily Rhythms]]** — recurring behaviors that build consistency over time.
+A useful answer should not repeat a generic productivity script. It should:
 
-## How the Features Work Together
+1. inspect the attached grocery task and the schedule you allowed it to use;
+2. identify the open windows and any uncertainty;
+3. recommend a specific time with a reason;
+4. state the assumption that could change the answer; and
+5. leave the decision and any schedule change to you.
 
-ChronoSpark does not force every situation through one rigid workflow. Its features support different parts of the operating cycle:
+Follow-up questions should continue the same line of thought, so “What if traffic is worse after 6?” refines the answer instead of starting over.
 
-- **Creator** captures information and intent.
-- **Timeline** gives actions an operational time context.
-- **Nexus** shows the current state and the most useful next action.
-- **Smart Planner** creates and reconciles explainable plans.
-- **SI Console** supports deeper strategic investigation and decision-making.
-- **Trajectory Engine** examines possible futures and necessary corrections.
-- **Progression** measures advancement and highlights leverage.
+## Start here
 
-Together, these capabilities help transform information into awareness, awareness into action, and action into meaningful progress.
+- [[Getting Started]] — build the first useful loop.
+- [[Core Concepts]] — understand records, signals, and decisions.
+- [[Smart Planner]] — turn context into an explainable plan.
+- [[SI Console]] — investigate a complex choice.
+- [[Trajectory Engine]] — compare possible futures.
+- [[Progression]] — understand evidence-backed advancement.
+- [[Settings]] — manage permissions, intelligence, account, and privacy controls.
 
-## Privacy, Security, and Account Controls
+## Trust contract
 
-- [[Privacy Policy]]
-- [[Security Policy]]
-- [[Account Deletion]]
+- **No ads.** Axiomara is not funded by attention or forced video views.
+- **Explicit AI.** A user can see when an external intelligence action is requested and what context it may use.
+- **Human authority.** Recommendations do not silently create, move, complete, or delete commitments.
+- **Visible uncertainty.** Assumptions and missing context should be named, not hidden behind confident language.
+- **Account control.** Privacy, access, billing, and deletion controls remain part of the product surface.
 
-## Quick Navigation
+Axiomara is decision support. It is not medical, legal, financial, emergency, or other professional advice, and it does not guarantee an outcome.
 
-### Product Fundamentals
-
-- [[Overview]]
-- [[Getting Started]]
-- [[Core Concepts]]
-- [[Our Mission]]
-- [[Daily Workflow]]
-
-### Available Feature Guides
-
-- [[Nexus]]
-- [[Smart Planner]]
-- [[Creator]]
-- [[SI Console]]
-- [[Timeline]]
-- [[Settings]]
-
-### Planning Records
-
-- [[Tasks]]
-- [[Goals]]
-- [[Notes]]
-- [[Daily Rhythms]]
-
-### Help and Project Information
+## Help and policies
 
 - [[FAQ]]
 - [[Troubleshooting]]
-- [[Notifications & Reminders]]
-- [[Roadmap]]
-- [[Release Notes]]
-
-## Welcome to ChronoSpark
-
-ChronoSpark is more than a task manager. It is a connected planning and decision-support system designed to help people understand what matters, act with clarity, and build durable momentum.
+- [[Privacy Policy]]
+- [[Security Policy]]
+- [[Account Deletion]]
+- [[Support Page]]

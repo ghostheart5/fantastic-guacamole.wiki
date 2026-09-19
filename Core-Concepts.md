@@ -1,107 +1,63 @@
 # Core Concepts
 
-*Last updated: August 16, 2026*
+## The decision graph
 
-ChronoSpark is a personal operating system for planning, reflection, decision support, execution, and durable momentum. It is not a collection of disconnected lists: its features connect information, context, choices, and action into one operating model.
+Axiomara treats planning as a connected graph rather than a pile of unrelated entries.
 
-## The ChronoSpark Operating Model
+```text
+Goal ──gives direction──▶ Task ──occupies time──▶ Timeline
+  │                         │                         │
+  └──supported by──▶ Daily Rhythm                   │
+                            ▲                        │
+Note ──adds context─────────┴────────────────────────┘
+```
 
-ChronoSpark helps turn information into useful action:
+Connections are useful only when they remain understandable. A note does not silently become a task. A recommendation does not silently become a commitment. The record owner stays visible.
 
-**Capture → Schedule → Understand → Plan → Investigate → Anticipate → Advance**
+## Context is selected, not assumed
 
-This is not a mandatory linear workflow. Different situations call for different features, but each feature has a clear role in the overall system.
+Smart Planner and SI Console should use the context attached or permitted for the current question. Filters, selected entities, scenario controls, and follow-up conversation are part of the request. Changing them should be capable of changing the answer when they change the evidence.
 
-## First-Use Activation
+## Energy, Clarity, and Momentum
 
-The first-use journey establishes a usable operating loop:
+These signals describe different dimensions:
 
-1. **[[Creator]]** — capture the first task, goal, note, or Daily Rhythm.
-2. **[[Timeline]]** — give the first action an executable time context.
-3. **[[Nexus]]** — use the current operating state and next-best action to continue.
+- **Energy:** “How much realistic capacity appears available?”
+- **Clarity:** “How well is the next decision understood?”
+- **Momentum:** “Is recorded follow-through accumulating?”
 
-**Creator → Timeline → Nexus**
+They should not be collapsed into one vague wellness score. A person can have high clarity and low energy, or strong momentum while facing a difficult decision. Nexus and Trajectory use the combination to frame the next move.
 
-## Core Features
+## Explainability contract
 
-ChronoSpark has seven core features:
+A recommendation is explainable when a user can answer:
 
-| Feature | Role in the system |
-| --- | --- |
-| **[[Nexus]]** | Shows the current operating state, priorities, commitments, and next-best action. |
-| **[[Smart Planner]]** | Creates explainable plans and reconciles goals, tasks, schedules, constraints, and priorities. |
-| **[[Creator]]** | Provides intelligent intake for tasks, goals, notes, and Daily Rhythms. |
-| **[[SI Console]]** | Supports deeper strategic investigation and turns evidence, context, and explanations into executable guidance. |
-| **[[Timeline]]** | Organizes operational history, schedules, sequencing, and execution across time. |
-| **Trajectory Engine** | Explores explicit future scenarios, assumptions, risks, and corrective actions. |
-| **Progression** | Tracks evidence-backed advancement and highlights actions that create meaningful leverage. |
+1. What did the system use?
+2. What did it infer?
+3. Why did this option rank above the alternatives?
+4. What could make the answer wrong?
+5. What, if anything, will change if I accept it?
 
-Dedicated Wiki pages for Trajectory Engine and Progression will be linked here when those feature guides are created and audited.
+If evidence is missing, Axiomara should ask a useful question or name the limitation. It should not hide uncertainty with generic confidence.
 
-## Core Records
+## Conversation continuity
 
-Creator manages the primary records that make the operating system useful:
+A follow-up belongs to the active decision thread. It should retain the relevant question, selected records, earlier answer, and newly supplied constraint. Users can start a fresh question when they want a new context.
 
-- **[[Tasks]]** — concrete actions that move work forward.
-- **[[Goals]]** — desired outcomes and longer-term direction.
-- **[[Notes]]** — ideas, knowledge, planning context, and reflection.
-- **[[Daily Rhythms]]** — recurring behaviors that build consistency over time.
+## Scenario versus action
 
-Tasks, goals, notes, and Daily Rhythms are Creator-owned inputs. Timeline is their scheduling and execution projection, not a second authoring system.
+A scenario is a possibility to inspect. It does not change the Timeline or any record. An action is a user-approved change in the product. Keeping those concepts separate allows ambitious exploration without accidental commitments.
 
-## Supporting Concepts
+## Progress without manipulation
 
-### Momentum
+Experience, levels, streaks, and Momentum exist to make recorded progress visible. They are not advertisements, gambling mechanics, or judgments about a person's worth. Axiomara contains no ads and never requires a user to watch one.
 
-Momentum is the accumulation of meaningful progress over time. It grows through completed actions, consistent Daily Rhythms, goal advancement, planning, recovery, and regular review. Momentum is a system signal, not a separate product surface.
+## Related pages
 
-### Guidance
-
-Guidance turns current information into useful next steps. Nexus, Smart Planner, and SI Console provide different forms of guidance: current-state awareness, explainable planning, and deeper strategic investigation. The user remains in control of decisions and actions.
-
-### Reflection
-
-Reflection converts experience into learning. It helps users review accomplishments, challenges, priorities, decisions, and direction, then adjust the next plan with better context.
-
-### Mission Context
-
-A mission is a higher-level personal direction or grouping that gives goals and everyday work strategic context. It is a concept within the planning model, not a separate core feature or destination.
-
-### Preferences and Controls
-
-Profile and **[[Settings]]** support the experience through identity, preferences, permissions, reminders, notifications, privacy controls, and application configuration. They are supporting surfaces rather than separate intelligence features.
-
-## How the System Works Together
-
-- **Creator** captures intent and information.
-- **Timeline** turns planned work into an operational schedule and execution history.
-- **Nexus** makes the present operating state understandable.
-- **Smart Planner** turns constraints and priorities into an explainable plan.
-- **SI Console** helps investigate complex decisions and recommended actions.
-- **Trajectory Engine** makes future possibilities and corrections explicit.
-- **Progression** measures advancement and identifies leverage.
-
-Together, these features help users move from information to awareness, from awareness to action, and from action to meaningful progress.
-
-## Terminology
-
-- Use **Daily Rhythms** for recurring behaviors in public product language.
-- Use **Reflection** rather than Journal.
-- **Insight** is an output from Smart Planner or SI Console, not a separate product surface.
-- **Mission** is strategic context, not a standalone primary feature.
-- ChronoSpark does not use Focus, Session, Smart Coach, or Flowmap as current standalone product features.
-
-## Related Information
-
-- [[Home]]
-- [[Overview]]
-- [[Getting Started]]
+- [[Creator]]
+- [[Timeline]]
 - [[Nexus]]
 - [[Smart Planner]]
-- [[Creator]]
 - [[SI Console]]
-- [[Timeline]]
-- [[Tasks]]
-- [[Goals]]
-- [[Notes]]
-- [[Daily Rhythms]]
+- [[Trajectory Engine]]
+- [[Progression]]

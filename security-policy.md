@@ -40,4 +40,4 @@ Use GitHub private vulnerability reporting for this repository:
   disclosure timeline with the reporter.
 - If the report is declined, we will provide a reason when possible.
 
-Thank you for helping keep ChronoSpark and its users safe.
+Thank you for helping keep Axiomara and its users safe.

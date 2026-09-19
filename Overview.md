@@ -1,76 +1,56 @@
-# ChronoSpark Overview
+# Axiomara Overview
 
-ChronoSpark is a planning and decision-support system for people who want to understand the day, decide the next move, and maintain momentum through deliberate action and reflection.
+Most planning tools store lists. Axiomara is built to reason across the relationships between those lists: what you want, what is scheduled, what changed, what your current capacity looks like, and which next move has the strongest evidence.
 
-It connects planning inputs, scheduled work, and available guidance without treating every signal as an automatic conclusion. The user remains responsible for the choices they make.
+## From records to decisions
 
-## The product flow
+Axiomara begins with four human-readable records:
 
-ChronoSpark supports a practical working sequence:
-
-1. **Orient in Nexus** — review the connected context that is available now.
-2. **Create in Creator** — capture and manage tasks, goals, Daily Rhythms, and notes.
-3. **Plan in Timeline** — plan and review scheduled action.
-4. **Act deliberately** — follow through on the commitment you chose.
-5. **Reflect and adjust** — retain useful context and choose the next change intentionally.
-
-This is a planning cycle, not a promise that every day will be predictable or optimized.
-
-## Core surfaces
-
-### Nexus
-
-[[Nexus]] is the main and home surface. It helps you orient to connected planning state and choose what deserves attention next.
-
-### Creator
-
-[[Creator]] is where you create and manage planning inputs: tasks, goals, Daily Rhythms, and notes. A Note can capture context without automatically becoming a commitment.
-
-### Timeline
-
-[[Timeline]] is where you plan and review scheduled action. Creator owns the inputs; Timeline is their scheduling projection, not a second authoring surface.
-
-### Smart Planner
-
-[[Smart Planner]] provides guidance assistance when you want help working through an available planning context. Its output is guidance to evaluate.
-
-### SI Console
-
-[[SI Console]] is an explainable recommendation and decision surface for deeper investigation. It can help you examine relevant context, limits, and options without replacing your judgment.
-
-### Trajectory Engine and Progression
-
-Trajectory Engine examines forward-looking scenarios and corrections. Progression focuses on evidence-backed advancement and leverage actions. Both are intended to support deliberate direction-setting, not guarantee a particular future.
-
-## Planning inputs
-
-ChronoSpark uses four primary Creator-owned inputs:
-
-| Input | Purpose |
+| Record | Meaning |
 | --- | --- |
-| **Task** | A specific action you intend to complete. |
-| **Goal** | An outcome you are working toward. |
-| **Daily Rhythm** | A repeatable action or routine you want to practice consistently. |
-| **Note** | Context, information, research, ideas, decisions, and reflection. |
+| **Task** | A concrete action that can be completed. |
+| **Goal** | A desired outcome that may require several actions. |
+| **Daily Rhythm** | A repeatable behavior that supports consistency. |
+| **Note** | Context, research, reflection, or an idea that should not be forced into a commitment. |
 
-These inputs can support one another, but they do not automatically convert into a plan, recommendation, or scheduled action.
+Those records become more useful when the system can connect them. A goal can provide direction to a task. A note can explain a constraint. A Daily Rhythm can support a goal. Timeline can place action in time without becoming a second authoring system.
 
-## Guidance and control
+## Three operating signals
 
-ChronoSpark is designed to make context easier to work with, not to make decisions on your behalf. Smart Planner and SI Console may help you explore what is available, while you decide whether to act, defer, revise, or seek more information.
+- **Energy** represents available capacity inferred from the evidence you provide. It is not a medical measurement.
+- **Clarity** represents how well the next decision is supported and understood.
+- **Momentum** represents sustained evidence of meaningful follow-through over time.
 
-ChronoSpark is not professional medical, legal, financial, or emergency advice. It does not guarantee productivity, momentum, or personal outcomes.
+These signals should change when their supporting evidence changes. They are planning aids, not scores of personal worth.
 
-## Related pages
+## Three levels of intelligence
 
-- [[Our Mission]]
+1. **Orientation:** Nexus summarizes the current operating state and highlights what deserves attention.
+2. **Planning:** Smart Planner turns selected records and constraints into a feasible, explainable plan.
+3. **Investigation:** SI Console examines a broader question, compares trade-offs, and exposes assumptions, limitations, and possible actions.
+
+Trajectory Engine extends the view forward. Progression looks backward at recorded evidence. Together, they create a feedback loop rather than a one-time answer.
+
+## What makes an Axiomara answer useful
+
+Every consequential recommendation should make five things understandable:
+
+- **Context:** which user-approved records and signals influenced the response;
+- **Reasoning:** why the recommendation follows from that context;
+- **Assumptions:** what the system inferred or could not verify;
+- **Action:** what the user could do next;
+- **Control:** what will happen only if the user chooses it.
+
+## Product boundaries
+
+Axiomara can organize information, support planning, and explain possible actions. It cannot know every part of a person's life, guarantee a future outcome, or replace professional judgment. The user decides whether a recommendation fits.
+
+## Continue
+
+- [[Getting Started]]
 - [[Core Concepts]]
 - [[Nexus]]
-- [[Creator]]
-- [[Daily Workflow]]
-- [[Timeline]]
 - [[Smart Planner]]
 - [[SI Console]]
-- [[Notes]]
-- [[Goals]]
-- [[Daily Rhythms]]
+- [[Trajectory Engine]]
+- [[Progression]]
